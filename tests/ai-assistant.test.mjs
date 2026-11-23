@@ -12,7 +12,7 @@ const validMonthly = { win: "Signed our first customer.", focus: "Improve onboar
 const validCoffee = { agenda: ["3 min: introductions", "8 min: goals", "4 min: next steps"], questions: ["What are you working on?", "What have you learned?", "How can we help each other?"] };
 
 function fixture(options = {}) {
-    const calls = { provider: [], rpc: [], selections: [] };
+    const calls = { provider: [], rpc: [], selections: [], logs: [] };
     const db = {
         auth: { getUser: async () => ({ data: { user: options.signedOut ? null : { id: "me" } }, error: null }) },
         rpc: async name => {
@@ -38,6 +38,7 @@ function fixture(options = {}) {
         }
     };
     const handler = createHandler({
+        logError: entry => calls.logs.push(entry),
         createClient: (_url, _key, config) => {
             assert.equal(config.global.headers.Authorization, "Bearer user-jwt");
             assert.equal(config.auth.persistSession, false);
@@ -60,6 +61,16 @@ function fixture(options = {}) {
         }))
     };
 }
+
+test("provider diagnostics exclude secrets, messages and unrecognized codes", async () => {
+    const f = fixture({ providerStatus: 403, payload: { error: {
+        status: "PERMISSION_DENIED", message: "test-secret private notes",
+        details: [{ reason: "API_KEY_INVALID", metadata: { key: "test-secret" } }, { reason: "private notes" }]
+    } } });
+    assert.equal((await f.send()).status, 502);
+    assert.deepEqual(f.calls.logs, [{ event: "gemini_request_failed", httpStatus: 403,
+        providerStatus: "PERMISSION_DENIED", reasons: ["API_KEY_INVALID"] }]);
+});
 
 test("monthly draft uses only submitted notes and never writes an update", async () => {
     const f = fixture();

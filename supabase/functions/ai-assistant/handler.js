@@ -41,7 +41,7 @@ const instructions = {
         "questions (exactly 3 useful conversation starters). Each string must be 1-400 characters."
 };
 
-export function createHandler({ createClient, env, fetchImpl = fetch }) {
+export function createHandler({ createClient, env, fetchImpl = fetch, logError = entry => console.error(entry) }) {
     return async function handler(request) {
         const headers = {
             "Access-Control-Allow-Origin": "*",
@@ -155,8 +155,22 @@ export function createHandler({ createClient, env, fetchImpl = fetch }) {
             } catch {
                 throw new RequestError(504, "Gemini did not respond in time. Your existing work is unchanged; try again later.");
             }
-            if (response.status === 429) throw new RequestError(429, "Gemini's usage limit has been reached. Try again later.");
-            if (!response.ok) throw new RequestError(502, "Gemini is unavailable. Please try again later or contact a project administrator.");
+            if (!response.ok) {
+                // Only allow known diagnostic codes into logs. Provider messages,
+                // bodies and arbitrary strings may contain secrets or member input.
+                const diagnostic = { event: "gemini_request_failed", httpStatus: response.status };
+                try {
+                    const { error } = await response.json();
+                    const statuses = ["INVALID_ARGUMENT", "UNAUTHENTICATED", "PERMISSION_DENIED", "NOT_FOUND", "RESOURCE_EXHAUSTED", "FAILED_PRECONDITION", "INTERNAL", "UNAVAILABLE"];
+                    const reasons = ["API_KEY_INVALID", "API_KEY_EXPIRED", "API_KEY_SERVICE_BLOCKED", "API_KEY_HTTP_REFERRER_BLOCKED", "API_KEY_IP_ADDRESS_BLOCKED", "SERVICE_DISABLED", "BILLING_DISABLED", "CONSUMER_INVALID"];
+                    if (statuses.includes(error?.status)) diagnostic.providerStatus = error.status;
+                    diagnostic.reasons = [...new Set((Array.isArray(error?.details) ? error.details : [])
+                        .map(detail => detail?.reason).filter(reason => reasons.includes(reason)))];
+                } catch { /* Status alone is useful if the response is not JSON. */ }
+                try { logError(diagnostic); } catch { /* Logging must not change the response. */ }
+                if (response.status === 429) throw new RequestError(429, "Gemini's usage limit has been reached. Try again later.");
+                throw new RequestError(502, "Gemini is unavailable. Please try again later or contact a project administrator.");
+            }
             let draft;
             try {
                 const payload = await response.json();
