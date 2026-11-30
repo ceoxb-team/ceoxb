@@ -32,7 +32,8 @@
       return;
     }
 
-    if (link.get("type") !== "invite") {
+    // "invite" from an approval, "recovery" from a resent set-password link
+    if (link.get("type") !== "invite" && link.get("type") !== "recovery") {
       showLinkProblem("Open this page from the invite link in your email.");
       return;
     }
