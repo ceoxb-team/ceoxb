@@ -8,3 +8,7 @@ verify_jwt = false
 [functions.approve-application]
 # Admins only: requires a signed-in user's JWT, then checks the admin role
 verify_jwt = true
+
+[functions.admin-members]
+# Admins only: requires a signed-in user's JWT, then checks the admin role
+verify_jwt = true
