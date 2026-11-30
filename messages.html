@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEO XB - Messages</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a href="dashboard.html" class="logo">
+      <img src="imgs/logo.svg" alt="CEO XB">
+    </a>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="cohorts.html">Cohorts</a>
+      <a href="calendar.html">Schedule</a>
+      <a href="connect.html">Community</a>
+      <a href="messages.html" class="nav-messages-link" aria-current="page">Messages</a>
+      <details class="account-menu">
+        <summary>Account</summary>
+        <div class="account-menu-panel">
+          <a href="profile.html">My Profile</a>
+          <a href="#" id="signout">Sign Out</a>
+        </div>
+      </details>
+    </div>
+  </nav>
+</header>
+
+<main class="dashboard messages-page">
+  <section class="dashboard-header">
+    <h1>Messages</h1>
+    <p>Private conversations with other CEO XB members. Only you and the other person can see them.</p>
+  </section>
+
+  <p id="messages-status" class="messages-status" role="status" aria-live="polite"></p>
+
+  <div class="messages-layout">
+    <aside class="dashboard-card messages-sidebar" aria-label="Conversations">
+      <form id="new-message-form" class="messages-new">
+        <label for="new-message-member">Start a conversation</label>
+        <div class="messages-new-row">
+          <select id="new-message-member" required>
+            <option value="">Select a member</option>
+          </select>
+          <button type="submit" id="new-message-start">Open</button>
+        </div>
+      </form>
+
+      <h2 class="messages-list-title">Conversations</h2>
+      <ul id="conversation-list" class="messages-conversation-list"></ul>
+      <p id="conversation-empty" class="messages-empty" hidden>
+        No conversations yet. Pick a member above to send your first message.
+      </p>
+    </aside>
+
+    <section class="dashboard-card messages-thread" aria-label="Conversation">
+      <div id="thread-placeholder" class="messages-placeholder">
+        <p>Select a conversation, or start a new one.</p>
+      </div>
+
+      <div id="thread" class="messages-thread-inner" hidden>
+        <div class="messages-thread-header">
+          <button type="button" id="thread-back" class="messages-back" aria-label="Back to conversations">←</button>
+          <h2 id="thread-title"></h2>
+          <button type="button" id="thread-clear" class="messages-clear">Clear conversation</button>
+        </div>
+
+        <ol id="message-list" class="messages-message-list" aria-live="polite"></ol>
+
+        <form id="message-form" class="messages-composer">
+          <label for="message-input" class="messages-visually-hidden">Write a message</label>
+          <textarea id="message-input" rows="2" maxlength="2000"
+                    placeholder="Write a message..." required></textarea>
+          <button type="submit" id="message-send">Send</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer><p>CEO XB</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+<script src="messages.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

@@ -4785,3 +4785,366 @@ html[data-theme="dark"] .admin-badge-declined {
 .admin-empty {
   color: var(--muted);
 }
+
+/* Messages: one-on-one conversations (messages.html) */
+.member-message-button {
+  margin-right: 10px;
+}
+
+.nav-unread-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.messages-status {
+  min-height: 1.5em;
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.messages-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.messages-sidebar,
+.messages-thread {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 520px;
+}
+
+.messages-new {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.messages-new label {
+  font-weight: 600;
+}
+
+.messages-new-row {
+  display: grid;
+  gap: 8px;
+}
+
+.messages-new select,
+.messages-new button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.messages-new select {
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--text);
+}
+
+.messages-new button,
+.messages-composer button {
+  min-height: 42px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.messages-new button:hover,
+.messages-composer button:hover {
+  background: var(--dark-navy);
+}
+
+.messages-composer button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.messages-list-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.messages-conversation-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.messages-conversation {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  padding: 10px 44px 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.messages-conversation:hover {
+  background: var(--soft-blue);
+}
+
+.messages-conversation[aria-current="true"] {
+  background: var(--soft-blue);
+  border-color: var(--blue);
+}
+
+.messages-preview {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.messages-unread {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
+
+.messages-empty,
+.messages-placeholder {
+  color: var(--muted);
+}
+
+.messages-placeholder {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.messages-thread-inner {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.messages-thread-inner[hidden],
+.messages-placeholder[hidden] {
+  display: none;
+}
+
+.messages-thread-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.messages-thread-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.messages-back {
+  display: none;
+  min-width: 40px;
+  min-height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.messages-message-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 460px;
+  margin: 0;
+  padding: 16px 2px;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.messages-message {
+  max-width: 75%;
+  align-self: flex-start;
+  padding: 10px 14px;
+  border-radius: 14px 14px 14px 4px;
+  background: var(--soft-blue);
+  color: var(--text);
+}
+
+.messages-message.mine {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px 14px;
+  background: var(--navy);
+  color: #fff;
+}
+
+.messages-message p {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.messages-time {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.messages-composer {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.messages-composer textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+}
+
+.messages-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .messages-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .messages-layout .messages-thread {
+    display: none;
+  }
+
+  .messages-layout.showing-thread .messages-sidebar {
+    display: none;
+  }
+
+  .messages-layout.showing-thread .messages-thread {
+    display: flex;
+  }
+
+  .messages-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .messages-message {
+    max-width: 88%;
+  }
+}
+
+/* Messages: delete and clear */
+.messages-thread-header h2 {
+  flex: 1;
+  min-width: 0;
+}
+
+.messages-clear {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.messages-clear:hover {
+  background: var(--soft-blue);
+}
+
+.messages-delete {
+  display: block;
+  margin-top: 4px;
+  margin-left: auto;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.messages-delete:hover,
+.messages-delete:focus-visible {
+  opacity: 1;
+}
+
+.messages-delete:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.messages-message.deleted {
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+}
+
+.messages-message.deleted p {
+  font-style: italic;
+}
+
