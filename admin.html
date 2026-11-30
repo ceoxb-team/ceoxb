@@ -32,20 +32,96 @@
 
 <main class="dashboard admin-page">
   <section class="dashboard-header">
-    <h1>Applications</h1>
-    <p>Review CEOs who applied to join. Approving sends them an invite email.</p>
+    <h1>Admin</h1>
+    <p>Review applications, manage members, and share announcements and resources.</p>
   </section>
 
-  <div class="admin-tabs" role="tablist" aria-label="Application status">
-    <button type="button" role="tab" id="tab-pending"
-            aria-selected="true" data-status="pending">Pending</button>
-    <button type="button" role="tab" id="tab-reviewed"
-            aria-selected="false" data-status="reviewed">Reviewed</button>
-  </div>
+  <nav class="section-subnav admin-sections" aria-label="Admin sections">
+    <a href="#applications" data-panel="applications" aria-current="page">Applications</a>
+    <a href="#members" data-panel="members">Members</a>
+    <a href="#announcements" data-panel="announcements">Announcements</a>
+    <a href="#resources" data-panel="resources">Resources</a>
+    <a href="cohorts.html#cohort-admin-panel">Manage cohorts</a>
+  </nav>
 
-  <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+  <!-- Applications -->
+  <section id="panel-applications" class="admin-panel">
+    <div class="admin-tabs" role="tablist" aria-label="Application status">
+      <button type="button" role="tab" id="tab-pending"
+              aria-selected="true" data-status="pending">Pending</button>
+      <button type="button" role="tab" id="tab-reviewed"
+              aria-selected="false" data-status="reviewed">Reviewed</button>
+    </div>
 
-  <section id="application-list" class="admin-application-list"></section>
+    <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+
+    <section id="application-list" class="admin-application-list"></section>
+  </section>
+
+  <!-- Members -->
+  <section id="panel-members" class="admin-panel" hidden>
+    <p class="admin-panel-intro">
+      Approved members and their roles. Removing someone's access signs them
+      out of member pages right away.
+    </p>
+    <p id="members-status" class="admin-status" role="status" aria-live="polite"></p>
+    <div class="admin-table-wrap">
+      <table class="admin-members-table">
+        <thead>
+          <tr>
+            <th scope="col">Member</th>
+            <th scope="col">Role</th>
+            <th scope="col">Last sign-in</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="members-list"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Announcements -->
+  <section id="panel-announcements" class="admin-panel" hidden>
+    <form id="announcement-form" class="dashboard-card admin-form">
+      <h2 id="announcement-form-title">Post an announcement</h2>
+      <label for="announcement-title">Title</label>
+      <input type="text" id="announcement-title" maxlength="120" required>
+      <label for="announcement-body">Message</label>
+      <textarea id="announcement-body" rows="4" maxlength="2000" required></textarea>
+      <div class="admin-form-actions">
+        <button type="submit" id="announcement-submit" class="admin-approve">Post announcement</button>
+        <button type="button" id="announcement-cancel" class="admin-decline" hidden>Cancel editing</button>
+      </div>
+    </form>
+    <p id="announcements-status" class="admin-status" role="status" aria-live="polite"></p>
+    <div id="announcements-list" class="admin-application-list"></div>
+  </section>
+
+  <!-- Resources -->
+  <section id="panel-resources" class="admin-panel" hidden>
+    <form id="resource-form" class="dashboard-card admin-form">
+      <h2 id="resource-form-title">Add a learning resource</h2>
+      <label for="resource-title">Title</label>
+      <input type="text" id="resource-title" maxlength="150" required>
+      <label for="resource-url">Link (must start with https://)</label>
+      <input type="url" id="resource-url" maxlength="500" placeholder="https://" required>
+      <label for="resource-category">Category</label>
+      <select id="resource-category" required>
+        <option value="Leadership">Leadership</option>
+        <option value="Strategy">Strategy</option>
+        <option value="Finance">Finance</option>
+        <option value="Operations">Operations</option>
+      </select>
+      <label for="resource-description">Short description (optional)</label>
+      <textarea id="resource-description" rows="3" maxlength="500"></textarea>
+      <div class="admin-form-actions">
+        <button type="submit" id="resource-submit" class="admin-approve">Add resource</button>
+        <button type="button" id="resource-cancel" class="admin-decline" hidden>Cancel editing</button>
+      </div>
+    </form>
+    <p id="resources-status" class="admin-status" role="status" aria-live="polite"></p>
+    <div id="resources-list" class="admin-application-list"></div>
+  </section>
 </main>
 
 <footer><p>CEO XB</p></footer>
@@ -53,6 +129,7 @@
 <script src="supabase.js"></script>
 <script src="script.js"></script>
 <script src="admin.js"></script>
+<script src="admin-tools.js"></script>
 <script src="theme.js"></script>
 </body>
 </html>
