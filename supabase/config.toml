@@ -2,8 +2,16 @@
 project_id = "ceoxb"
 
 [functions.submit-application]
-# Public form endpoint: protected by the Turnstile captcha instead of a JWT
+# Public form endpoint: protected by the reCAPTCHA checkbox instead of a JWT
 verify_jwt = false
+
+[functions.approve-application]
+# Admins only: requires a signed-in user's JWT, then checks the admin role
+verify_jwt = true
+
+[functions.admin-members]
+# Admins only: requires a signed-in user's JWT, then checks the admin role
+verify_jwt = true
 
 [functions.ai-assistant]
 # User-facing endpoint; handler also verifies the user and approved-member role.

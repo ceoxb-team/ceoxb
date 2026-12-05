@@ -7,7 +7,7 @@ async function getCurrentUser() {
 const pageName = window.location.pathname.split("/").pop().replace(/\.html$/, "");
 
 const memberPages = ["dashboard", "learn", "connect", "coffee",
-    "discuss", "profile", "calendar", "cohorts"];
+    "discuss", "profile", "calendar", "cohorts", "admin", "messages"];
 
 // Send visitors who aren't signed-in, approved members to sign in.
 // The database enforces this too; this just avoids showing empty pages.
@@ -32,8 +32,71 @@ if (memberPages.includes(pageName)) {
                 "onboarding_files/signin.html#error=" +
                 (error ? "access_check_failed" : "not_approved")
             );
+            return;
         }
+
+        showAdminLink();
+        updateUnreadBadge();
+
+        // Keep the badge current while the page stays open
+        setInterval(function() {
+            if (!document.hidden) updateUnreadBadge();
+        }, 60000);
     });
+}
+
+// Shows the number of unread messages next to "Messages" in the nav
+async function updateUnreadBadge() {
+    const link = document.querySelector(".nav-messages-link");
+
+    if (!link) {
+        return;
+    }
+
+    const { data: count, error } = await _supabase.rpc("ceoxb_unread_message_count");
+    let badge = link.querySelector(".nav-unread-badge");
+
+    if (error || !count) {
+        if (badge) badge.remove();
+        link.removeAttribute("aria-label");
+        return;
+    }
+
+    if (!badge) {
+        badge = document.createElement("span");
+        badge.className = "nav-unread-badge";
+        link.appendChild(badge);
+    }
+
+    badge.textContent = count > 99 ? "99+" : String(count);
+    link.setAttribute("aria-label", "Messages, " + count + " unread");
+}
+
+// Admins get an "Admin" link in the account menu (the page itself is
+// protected by the database; this only controls what's shown)
+async function showAdminLink() {
+    const menu = document.querySelector(".account-menu-panel");
+
+    if (!menu || menu.querySelector(".admin-menu-link")) {
+        return;
+    }
+
+    const { data: isAdmin } = await _supabase.rpc("is_admin");
+
+    if (isAdmin !== true) {
+        return;
+    }
+
+    const link = document.createElement("a");
+    link.href = "admin.html";
+    link.className = "admin-menu-link";
+    link.textContent = "Admin";
+
+    if (pageName === "admin") {
+        link.setAttribute("aria-current", "page");
+    }
+
+    menu.prepend(link);
 }
 
 const signout = document.getElementById("signout");
@@ -268,12 +331,22 @@ if (memberSearch) {
             }
         }
 
+    // No "Send Message" on your own profile
+    if (profile.id !== viewerId) {
+        const messageButton = document.createElement("a");
+        messageButton.href =
+            "messages?member=" + encodeURIComponent(profile.id);
+        messageButton.className = "member-coffee-button member-message-button";
+        messageButton.textContent = "✉ Send Message";
+        content.appendChild(messageButton);
+    }
+
     const coffeeButton = document.createElement("a");
     coffeeButton.href =
         "coffee.html?member=" + encodeURIComponent(profile.id);
     coffeeButton.className = "member-coffee-button";
     coffeeButton.textContent = "☕ Schedule Coffee Chat";
-    
+
     content.appendChild(coffeeButton);
     
     dialog.appendChild(content);
@@ -290,7 +363,13 @@ if (memberSearch) {
     });
     }
 
+    // Signed-in member's id, so their own card skips "Send Message"
+    let viewerId = null;
+
     async function loadMembers() {
+        const viewer = await getCurrentUser();
+        viewerId = viewer ? viewer.id : null;
+
         const { data, error } = await _supabase
             .from("profiles")
             .select("id, name, role, company, location, about, interests, avatar_url, " +
