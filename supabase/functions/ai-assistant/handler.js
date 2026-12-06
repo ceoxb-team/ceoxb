@@ -31,8 +31,13 @@ function validateDraft(task, value) {
 }
 
 const instructions = {
-    "monthly-update": "Rewrite the supplied CEO's win, focus, and ask notes clearly and concisely. " +
-        "Preserve their meaning and voice. Do not invent facts, numbers, accomplishments, or requests. " +
+    "monthly-update": "Rewrite the CEO's Win, Focus, and Ask so they are clear, concise, and natural while preserving the CEO's meaning and voice. " +
+        "Read all three fields together. When useful, lead the Win with the result, make the Focus easier to understand, " +
+        "and use relevant context from the Win or Focus to make the Ask more specific and easier for peers to answer. " +
+        "Preserve important details, including numbers, timeframes, uncertainty, and whether a decision or action is still being considered. " +
+        "Do not invent facts, accomplishments, commitments, or requests. Do not turn a tentative idea into a firm plan, " +
+        "or add context to an Ask if it changes what the CEO is requesting. " +
+        "Do not force every field into a particular structure. Keep each field's purpose and retain details needed to understand the update. " +
         "Return JSON with exactly these string keys: win, focus, ask. Each must be 1-500 characters.",
     "coffee-chat": "Prepare a 15-minute introductory coffee chat for Member A and Member B. " +
         "Use only the supplied roles and interests and the requesting member's optional goal. " +
