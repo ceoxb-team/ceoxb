@@ -1,9 +1,9 @@
 {
-  "run": "mxfk2yht",
-  "startedAt": "2026-12-09T03:15:51.154Z",
+  "run": "mxfnrexa",
+  "startedAt": "2026-12-09T04:58:51.082Z",
   "site": "http://localhost:3000",
   "summary": {
-    "passed": 129,
+    "passed": 165,
     "failed": 0,
     "skipped": 0
   },
@@ -16,7 +16,7 @@
           "FR-11",
           "NFR-Security"
         ],
-        "seconds": 0.048277,
+        "seconds": 0.049266,
         "result": "PASS",
         "detail": ""
       },
@@ -26,7 +26,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.003725,
+        "seconds": 0.003494,
         "result": "PASS",
         "detail": ""
       },
@@ -36,7 +36,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.002069,
+        "seconds": 0.002684,
         "result": "PASS",
         "detail": ""
       },
@@ -46,7 +46,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.002554,
+        "seconds": 0.002848,
         "result": "PASS",
         "detail": ""
       },
@@ -57,7 +57,7 @@
           "FR-11",
           "NFR-Security"
         ],
-        "seconds": 0.00176,
+        "seconds": 0.001779,
         "result": "PASS",
         "detail": ""
       },
@@ -67,7 +67,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.001763,
+        "seconds": 0.001655,
         "result": "PASS",
         "detail": ""
       },
@@ -77,7 +77,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.001541,
+        "seconds": 0.001682,
         "result": "PASS",
         "detail": ""
       },
@@ -87,7 +87,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.047756,
+        "seconds": 0.048319,
         "result": "PASS",
         "detail": ""
       },
@@ -98,7 +98,7 @@
           "FR-2",
           "NFR-Security"
         ],
-        "seconds": 0.002446,
+        "seconds": 0.002325,
         "result": "PASS",
         "detail": ""
       },
@@ -108,7 +108,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.004939,
+        "seconds": 0.004313,
         "result": "PASS",
         "detail": ""
       },
@@ -118,7 +118,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.00306,
+        "seconds": 0.003334,
         "result": "PASS",
         "detail": ""
       },
@@ -128,7 +128,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.00419,
+        "seconds": 0.003259,
         "result": "PASS",
         "detail": ""
       },
@@ -138,7 +138,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.001882,
+        "seconds": 0.002329,
         "result": "PASS",
         "detail": ""
       },
@@ -149,7 +149,7 @@
           "FR-2",
           "NFR-Errors"
         ],
-        "seconds": 0.001769,
+        "seconds": 0.001822,
         "result": "PASS",
         "detail": ""
       },
@@ -159,7 +159,7 @@
         "tags": [
           "FR-2"
         ],
-        "seconds": 0.002152,
+        "seconds": 0.001612,
         "result": "PASS",
         "detail": ""
       },
@@ -169,7 +169,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.001568,
+        "seconds": 0.00151,
         "result": "PASS",
         "detail": ""
       },
@@ -179,7 +179,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.000625,
+        "seconds": 0.000637,
         "result": "PASS",
         "detail": ""
       },
@@ -189,7 +189,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.000631,
+        "seconds": 0.000617,
         "result": "PASS",
         "detail": ""
       },
@@ -199,7 +199,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.001232,
+        "seconds": 0.001258,
         "result": "PASS",
         "detail": ""
       },
@@ -209,7 +209,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.001365,
+        "seconds": 0.00144,
         "result": "PASS",
         "detail": ""
       },
@@ -219,7 +219,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.003239,
+        "seconds": 0.003445,
         "result": "PASS",
         "detail": ""
       },
@@ -229,7 +229,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.001469,
+        "seconds": 0.00092,
         "result": "PASS",
         "detail": ""
       },
@@ -239,7 +239,7 @@
         "tags": [
           "FR-14"
         ],
-        "seconds": 0.002199,
+        "seconds": 0.001323,
         "result": "PASS",
         "detail": ""
       },
@@ -249,7 +249,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.001043,
+        "seconds": 0.000927,
         "result": "PASS",
         "detail": ""
       },
@@ -259,7 +259,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.001047,
+        "seconds": 0.000939,
         "result": "PASS",
         "detail": ""
       },
@@ -269,7 +269,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.013418,
+        "seconds": 0.013155,
         "result": "PASS",
         "detail": ""
       },
@@ -279,7 +279,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.00109,
+        "seconds": 0.001045,
         "result": "PASS",
         "detail": ""
       },
@@ -289,7 +289,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.048352,
+        "seconds": 0.048771,
         "result": "PASS",
         "detail": ""
       },
@@ -299,7 +299,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.002185,
+        "seconds": 0.002725,
         "result": "PASS",
         "detail": ""
       },
@@ -309,7 +309,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.00216,
+        "seconds": 0.002129,
         "result": "PASS",
         "detail": ""
       },
@@ -319,7 +319,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.002677,
+        "seconds": 0.002762,
         "result": "PASS",
         "detail": ""
       },
@@ -329,7 +329,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.002722,
+        "seconds": 0.001968,
         "result": "PASS",
         "detail": ""
       },
@@ -339,7 +339,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.005935,
+        "seconds": 0.005242,
         "result": "PASS",
         "detail": ""
       },
@@ -349,7 +349,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.001868,
+        "seconds": 0.001867,
         "result": "PASS",
         "detail": ""
       },
@@ -359,7 +359,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.004051,
+        "seconds": 0.003877,
         "result": "PASS",
         "detail": ""
       },
@@ -369,7 +369,7 @@
         "tags": [
           "NFR-Errors"
         ],
-        "seconds": 0.003273,
+        "seconds": 0.003152,
         "result": "PASS",
         "detail": ""
       },
@@ -379,7 +379,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.001569,
+        "seconds": 0.001656,
         "result": "PASS",
         "detail": ""
       }
@@ -392,7 +392,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 0.000732,
+        "seconds": 0.000788,
         "result": "PASS",
         "detail": ""
       },
@@ -403,7 +403,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 0.000184,
+        "seconds": 0.000156,
         "result": "PASS",
         "detail": ""
       },
@@ -414,7 +414,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 0.000214,
+        "seconds": 0.000082,
         "result": "PASS",
         "detail": ""
       },
@@ -424,7 +424,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.000204,
+        "seconds": 0.000138,
         "result": "PASS",
         "detail": ""
       },
@@ -434,7 +434,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.000098,
+        "seconds": 0.000082,
         "result": "PASS",
         "detail": ""
       },
@@ -444,7 +444,7 @@
         "tags": [
           "FR-1"
         ],
-        "seconds": 0.000111,
+        "seconds": 0.000069,
         "result": "PASS",
         "detail": ""
       },
@@ -455,7 +455,7 @@
           "FR-11",
           "NFR-Privacy"
         ],
-        "seconds": 0.000131,
+        "seconds": 0.000109,
         "result": "PASS",
         "detail": ""
       },
@@ -465,7 +465,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000151,
+        "seconds": 0.00013,
         "result": "PASS",
         "detail": ""
       },
@@ -476,7 +476,7 @@
           "FR-3",
           "NFR-Security"
         ],
-        "seconds": 0.00021,
+        "seconds": 0.000204,
         "result": "PASS",
         "detail": ""
       },
@@ -486,7 +486,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.000044,
+        "seconds": 0.000043,
         "result": "PASS",
         "detail": ""
       },
@@ -496,7 +496,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.000033,
+        "seconds": 0.000031,
         "result": "PASS",
         "detail": ""
       },
@@ -506,7 +506,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000028,
+        "seconds": 0.000025,
         "result": "PASS",
         "detail": ""
       },
@@ -516,7 +516,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000029,
+        "seconds": 0.000022,
         "result": "PASS",
         "detail": ""
       },
@@ -526,7 +526,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000028,
+        "seconds": 0.000023,
         "result": "PASS",
         "detail": ""
       },
@@ -537,7 +537,7 @@
           "FR-11",
           "NFR-Security"
         ],
-        "seconds": 0.000027,
+        "seconds": 0.000024,
         "result": "PASS",
         "detail": ""
       },
@@ -547,7 +547,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000026,
+        "seconds": 0.000021,
         "result": "PASS",
         "detail": ""
       },
@@ -558,7 +558,7 @@
           "FR-11",
           "NFR-Security"
         ],
-        "seconds": 0.000023,
+        "seconds": 0.000024,
         "result": "PASS",
         "detail": ""
       },
@@ -569,7 +569,7 @@
           "FR-11",
           "FR-7"
         ],
-        "seconds": 0.000024,
+        "seconds": 0.000021,
         "result": "PASS",
         "detail": ""
       },
@@ -579,7 +579,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000024,
+        "seconds": 0.000022,
         "result": "PASS",
         "detail": ""
       },
@@ -589,7 +589,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.000118,
+        "seconds": 0.000364,
         "result": "PASS",
         "detail": ""
       },
@@ -600,7 +600,7 @@
           "FR-5",
           "NFR-Security"
         ],
-        "seconds": 0.00004,
+        "seconds": 0.000071,
         "result": "PASS",
         "detail": ""
       },
@@ -610,7 +610,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.00003,
+        "seconds": 0.000056,
         "result": "PASS",
         "detail": ""
       },
@@ -621,7 +621,7 @@
           "FR-5",
           "NFR-Privacy"
         ],
-        "seconds": 0.000025,
+        "seconds": 0.000066,
         "result": "PASS",
         "detail": ""
       },
@@ -632,7 +632,7 @@
           "FR-5",
           "NFR-Security"
         ],
-        "seconds": 0.000029,
+        "seconds": 0.00008,
         "result": "PASS",
         "detail": ""
       },
@@ -642,7 +642,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.000032,
+        "seconds": 0.000089,
         "result": "PASS",
         "detail": ""
       },
@@ -653,7 +653,7 @@
           "FR-5",
           "FR-10"
         ],
-        "seconds": 0.00003,
+        "seconds": 0.000068,
         "result": "PASS",
         "detail": ""
       },
@@ -664,7 +664,7 @@
           "FR-5",
           "NFR-Security"
         ],
-        "seconds": 0.000056,
+        "seconds": 0.000191,
         "result": "PASS",
         "detail": ""
       },
@@ -674,7 +674,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.000079,
+        "seconds": 0.000075,
         "result": "PASS",
         "detail": ""
       },
@@ -684,7 +684,7 @@
         "tags": [
           "FR-5"
         ],
-        "seconds": 0.000034,
+        "seconds": 0.000078,
         "result": "PASS",
         "detail": ""
       },
@@ -694,7 +694,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 0.000024,
+        "seconds": 0.000062,
         "result": "PASS",
         "detail": ""
       },
@@ -705,7 +705,7 @@
           "FR-5",
           "NFR-Security"
         ],
-        "seconds": 0.000026,
+        "seconds": 0.000059,
         "result": "PASS",
         "detail": ""
       },
@@ -715,7 +715,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000705,
+        "seconds": 0.00033,
         "result": "PASS",
         "detail": ""
       },
@@ -725,7 +725,7 @@
         "tags": [
           "FR-11"
         ],
-        "seconds": 0.000201,
+        "seconds": 0.000117,
         "result": "PASS",
         "detail": ""
       },
@@ -735,7 +735,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 0.000123,
+        "seconds": 0.000092,
         "result": "PASS",
         "detail": ""
       },
@@ -745,7 +745,7 @@
         "tags": [
           "FR-14"
         ],
-        "seconds": 0.000132,
+        "seconds": 0.000087,
         "result": "PASS",
         "detail": ""
       },
@@ -756,7 +756,7 @@
           "FR-14",
           "NFR-Security"
         ],
-        "seconds": 0.000112,
+        "seconds": 0.000083,
         "result": "PASS",
         "detail": ""
       },
@@ -766,7 +766,7 @@
         "tags": [
           "FR-14"
         ],
-        "seconds": 0.00009,
+        "seconds": 0.000091,
         "result": "PASS",
         "detail": ""
       },
@@ -777,7 +777,7 @@
           "FR-4",
           "FR-6"
         ],
-        "seconds": 0.000613,
+        "seconds": 0.000298,
         "result": "PASS",
         "detail": ""
       },
@@ -787,7 +787,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 0.000217,
+        "seconds": 0.000096,
         "result": "PASS",
         "detail": ""
       },
@@ -797,7 +797,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 0.000147,
+        "seconds": 0.000086,
         "result": "PASS",
         "detail": ""
       },
@@ -807,7 +807,7 @@
         "tags": [
           "FR-4"
         ],
-        "seconds": 0.000127,
+        "seconds": 0.000071,
         "result": "PASS",
         "detail": ""
       },
@@ -818,7 +818,7 @@
           "FR-4",
           "NFR-Security"
         ],
-        "seconds": 0.000131,
+        "seconds": 0.000075,
         "result": "PASS",
         "detail": ""
       },
@@ -829,7 +829,7 @@
           "FR-4",
           "NFR-Security"
         ],
-        "seconds": 0.000636,
+        "seconds": 0.000067,
         "result": "PASS",
         "detail": ""
       },
@@ -839,7 +839,7 @@
         "tags": [
           "FR-7"
         ],
-        "seconds": 0.000111,
+        "seconds": 0.000063,
         "result": "PASS",
         "detail": ""
       },
@@ -850,7 +850,7 @@
           "FR-6",
           "NFR-Privacy"
         ],
-        "seconds": 0.000085,
+        "seconds": 0.000068,
         "result": "PASS",
         "detail": ""
       },
@@ -860,7 +860,7 @@
         "tags": [
           "FR-8"
         ],
-        "seconds": 0.000109,
+        "seconds": 0.000091,
         "result": "PASS",
         "detail": ""
       },
@@ -870,7 +870,7 @@
         "tags": [
           "FR-9"
         ],
-        "seconds": 0.000082,
+        "seconds": 0.000061,
         "result": "PASS",
         "detail": ""
       }
@@ -883,7 +883,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 5.001336,
+        "seconds": 4.836149,
         "result": "PASS",
         "detail": ""
       },
@@ -893,7 +893,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 1.109474,
+        "seconds": 0.98932,
         "result": "PASS",
         "detail": ""
       },
@@ -904,7 +904,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 0.138636,
+        "seconds": 0.109865,
         "result": "PASS",
         "detail": ""
       },
@@ -915,7 +915,7 @@
           "FR-1",
           "NFR-Security"
         ],
-        "seconds": 0.548684,
+        "seconds": 0.589401,
         "result": "PASS",
         "detail": ""
       },
@@ -926,7 +926,7 @@
           "FR-2",
           "NFR-Security"
         ],
-        "seconds": 2.230408,
+        "seconds": 2.350286,
         "result": "PASS",
         "detail": ""
       },
@@ -937,7 +937,7 @@
           "FR-3",
           "NFR-Privacy"
         ],
-        "seconds": 0.377779,
+        "seconds": 0.348169,
         "result": "PASS",
         "detail": ""
       },
@@ -947,7 +947,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.377865,
+        "seconds": 0.475687,
         "result": "PASS",
         "detail": ""
       },
@@ -958,7 +958,7 @@
           "FR-5",
           "NFR-Privacy"
         ],
-        "seconds": 0.623373,
+        "seconds": 0.5847,
         "result": "PASS",
         "detail": ""
       },
@@ -969,7 +969,7 @@
           "FR-5",
           "NFR-Privacy"
         ],
-        "seconds": 5.951276,
+        "seconds": 5.971402,
         "result": "PASS",
         "detail": ""
       },
@@ -980,7 +980,7 @@
           "FR-4",
           "NFR-Security"
         ],
-        "seconds": 1.768966,
+        "seconds": 2.686142,
         "result": "PASS",
         "detail": ""
       },
@@ -990,7 +990,7 @@
         "tags": [
           "NFR-Privacy"
         ],
-        "seconds": 0.538137,
+        "seconds": 0.759066,
         "result": "PASS",
         "detail": ""
       },
@@ -1000,7 +1000,7 @@
         "tags": [
           "NFR-Security"
         ],
-        "seconds": 0.3694,
+        "seconds": 0.370396,
         "result": "PASS",
         "detail": ""
       }
@@ -1013,7 +1013,7 @@
           "FR-1",
           "S1"
         ],
-        "seconds": 1.72949,
+        "seconds": 1.951278,
         "result": "PASS",
         "detail": ""
       },
@@ -1025,7 +1025,7 @@
           "S2",
           "S12"
         ],
-        "seconds": 2.224232,
+        "seconds": 2.069288,
         "result": "PASS",
         "detail": ""
       },
@@ -1037,7 +1037,7 @@
           "NFR-Security",
           "S12"
         ],
-        "seconds": 1.604345,
+        "seconds": 1.80574,
         "result": "PASS",
         "detail": ""
       },
@@ -1048,7 +1048,7 @@
           "FR-1",
           "S12"
         ],
-        "seconds": 4.742411,
+        "seconds": 4.889783,
         "result": "PASS",
         "detail": ""
       },
@@ -1060,7 +1060,7 @@
           "FR-11",
           "S13"
         ],
-        "seconds": 7.171032,
+        "seconds": 8.114218,
         "result": "PASS",
         "detail": ""
       },
@@ -1072,7 +1072,7 @@
           "FR-3",
           "S14"
         ],
-        "seconds": 6.755378,
+        "seconds": 5.86933,
         "result": "PASS",
         "detail": ""
       },
@@ -1083,7 +1083,7 @@
           "FR-2",
           "S13"
         ],
-        "seconds": 5.060757,
+        "seconds": 5.67968,
         "result": "PASS",
         "detail": ""
       },
@@ -1096,7 +1096,7 @@
           "S3",
           "S11"
         ],
-        "seconds": 3.173558,
+        "seconds": 3.422559,
         "result": "PASS",
         "detail": ""
       },
@@ -1107,7 +1107,7 @@
           "NFR-Security",
           "S4"
         ],
-        "seconds": 4.128653,
+        "seconds": 4.276043,
         "result": "PASS",
         "detail": ""
       },
@@ -1120,7 +1120,7 @@
           "S3",
           "S4"
         ],
-        "seconds": 6.73785,
+        "seconds": 6.571225,
         "result": "PASS",
         "detail": ""
       },
@@ -1131,7 +1131,7 @@
           "FR-8",
           "S4"
         ],
-        "seconds": 3.679045,
+        "seconds": 3.490638,
         "result": "PASS",
         "detail": ""
       },
@@ -1142,7 +1142,7 @@
           "FR-4",
           "S5"
         ],
-        "seconds": 4.331819,
+        "seconds": 4.463205,
         "result": "PASS",
         "detail": ""
       },
@@ -1155,7 +1155,7 @@
           "NFR-Privacy",
           "S6"
         ],
-        "seconds": 4.676342,
+        "seconds": 4.57838,
         "result": "PASS",
         "detail": ""
       },
@@ -1166,7 +1166,7 @@
           "FR-9",
           "S7"
         ],
-        "seconds": 8.607178,
+        "seconds": 8.732085,
         "result": "PASS",
         "detail": ""
       },
@@ -1177,7 +1177,7 @@
           "FR-13",
           "S8"
         ],
-        "seconds": 3.414964,
+        "seconds": 3.551651,
         "result": "PASS",
         "detail": ""
       },
@@ -1188,7 +1188,7 @@
           "FR-6",
           "S10"
         ],
-        "seconds": 6.85484,
+        "seconds": 6.830193,
         "result": "PASS",
         "detail": ""
       },
@@ -1200,7 +1200,7 @@
           "FR-7",
           "S15"
         ],
-        "seconds": 4.932184,
+        "seconds": 4.336493,
         "result": "PASS",
         "detail": ""
       },
@@ -1211,7 +1211,7 @@
           "FR-5",
           "S16"
         ],
-        "seconds": 9.162417,
+        "seconds": 11.086565,
         "result": "PASS",
         "detail": ""
       },
@@ -1223,7 +1223,7 @@
           "FR-10",
           "S16"
         ],
-        "seconds": 1.417996,
+        "seconds": 1.932791,
         "result": "PASS",
         "detail": ""
       },
@@ -1234,7 +1234,7 @@
           "FR-5",
           "S16"
         ],
-        "seconds": 1.231693,
+        "seconds": 1.784906,
         "result": "PASS",
         "detail": ""
       },
@@ -1245,7 +1245,7 @@
           "FR-5",
           "S16"
         ],
-        "seconds": 1.100985,
+        "seconds": 0.375962,
         "result": "PASS",
         "detail": ""
       },
@@ -1256,7 +1256,7 @@
           "FR-5",
           "S16"
         ],
-        "seconds": 1.341099,
+        "seconds": 1.365082,
         "result": "PASS",
         "detail": ""
       },
@@ -1268,7 +1268,7 @@
           "S13",
           "S4"
         ],
-        "seconds": 9.381545,
+        "seconds": 9.276626,
         "result": "PASS",
         "detail": ""
       },
@@ -1280,7 +1280,7 @@
           "S13",
           "S9"
         ],
-        "seconds": 6.746647,
+        "seconds": 7.4781,
         "result": "PASS",
         "detail": ""
       },
@@ -1292,7 +1292,7 @@
           "NFR-Security",
           "S13"
         ],
-        "seconds": 5.326909,
+        "seconds": 5.420886,
         "result": "PASS",
         "detail": ""
       },
@@ -1303,7 +1303,7 @@
           "FR-11",
           "S13"
         ],
-        "seconds": 5.027856,
+        "seconds": 5.297391,
         "result": "PASS",
         "detail": ""
       },
@@ -1315,7 +1315,7 @@
           "NFR-Security",
           "S13"
         ],
-        "seconds": 5.798443,
+        "seconds": 6.23867,
         "result": "PASS",
         "detail": ""
       },
@@ -1326,7 +1326,7 @@
           "FR-7",
           "S15"
         ],
-        "seconds": 5.675224,
+        "seconds": 5.734881,
         "result": "PASS",
         "detail": ""
       }
@@ -1338,7 +1338,7 @@
         "tags": [
           "NFR-Performance"
         ],
-        "seconds": 4.751957,
+        "seconds": 4.61477,
         "result": "PASS",
         "detail": ""
       },
@@ -1348,7 +1348,7 @@
         "tags": [
           "NFR-Performance"
         ],
-        "seconds": 14.757783,
+        "seconds": 13.791932,
         "result": "PASS",
         "detail": ""
       },
@@ -1358,7 +1358,7 @@
         "tags": [
           "NFR-Accessibility"
         ],
-        "seconds": 45.613281,
+        "seconds": 45.842676,
         "result": "PASS",
         "detail": ""
       },
@@ -1368,7 +1368,7 @@
         "tags": [
           "NFR-Mobile"
         ],
-        "seconds": 14.080242,
+        "seconds": 14.072931,
         "result": "PASS",
         "detail": ""
       },
@@ -1379,7 +1379,417 @@
           "NFR-Errors",
           "S3"
         ],
-        "seconds": 1.946273,
+        "seconds": 1.945769,
+        "result": "PASS",
+        "detail": ""
+      }
+    ],
+    "ai": [
+      {
+        "id": "AI-01",
+        "name": "[AI][NFR-Privacy] provider diagnostics exclude secrets, messages and unrecognized codes",
+        "tags": [
+          "AI",
+          "NFR-Privacy"
+        ],
+        "seconds": 0.025097,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-02",
+        "name": "[AI][FR-8][NFR-Privacy] monthly draft uses only submitted notes and never writes an update",
+        "tags": [
+          "AI",
+          "FR-8",
+          "NFR-Privacy"
+        ],
+        "seconds": 0.001296,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-03",
+        "name": "[AI][NFR-Security] missing authorization is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000422,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-04",
+        "name": "[AI][NFR-Security] invalid session is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000528,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-05",
+        "name": "[AI][NFR-Security] unapproved account is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000343,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-06",
+        "name": "[AI][NFR-Security] failed membership check is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.00024,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-07",
+        "name": "[AI][NFR-Security][NFR-Privacy] missing consent is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security",
+          "NFR-Privacy"
+        ],
+        "seconds": 0.000434,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-08",
+        "name": "[AI][NFR-Security] unsupported task is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000606,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-09",
+        "name": "[AI][NFR-Security] invalid JSON is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.001115,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-10",
+        "name": "[AI][NFR-Security] oversized request is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.001025,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-11",
+        "name": "[AI][NFR-Security] blank notes is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000465,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-12",
+        "name": "[AI][NFR-Security] long field is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000319,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-13",
+        "name": "[AI][NFR-Security] missing provider key is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000228,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-14",
+        "name": "[AI][NFR-Security] rate limited is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000275,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-15",
+        "name": "[AI][NFR-Security] missing migration is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.00024,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-16",
+        "name": "[AI][FR-9][NFR-Security] invalid chat ID is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Security"
+        ],
+        "seconds": 0.000303,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-17",
+        "name": "[AI][FR-9][NFR-Security] other person's chat is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Security"
+        ],
+        "seconds": 0.000617,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-18",
+        "name": "[AI][FR-9][NFR-Security] inaccessible chat is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Security"
+        ],
+        "seconds": 0.00124,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-19",
+        "name": "[AI][FR-9][NFR-Security] unaccepted chat is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Security"
+        ],
+        "seconds": 0.000301,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-20",
+        "name": "[AI][FR-9][NFR-Security] cancelled chat is rejected before contacting Gemini",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Security"
+        ],
+        "seconds": 0.000183,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-21",
+        "name": "[AI][FR-9][NFR-Privacy] coffee agenda excludes names, contact details, and chat messages",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Privacy"
+        ],
+        "seconds": 0.001047,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-22",
+        "name": "[AI][NFR-Errors] provider quota produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000861,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-23",
+        "name": "[AI][NFR-Errors] provider failure produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.001151,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-24",
+        "name": "[AI][NFR-Errors] provider timeout produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000547,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-25",
+        "name": "[AI][NFR-Errors] malformed draft produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000407,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-26",
+        "name": "[AI][NFR-Errors] overlong output produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000343,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-27",
+        "name": "[AI][NFR-Errors] blocked output produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000478,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-28",
+        "name": "[AI][NFR-Errors] truncated output produces a safe error",
+        "tags": [
+          "AI",
+          "NFR-Errors"
+        ],
+        "seconds": 0.000468,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-29",
+        "name": "[AI][NFR-Security] CORS preflight and unsupported HTTP methods do not call AI",
+        "tags": [
+          "AI",
+          "NFR-Security"
+        ],
+        "seconds": 0.000292,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-30",
+        "name": "[AI][FR-8][NFR-Errors] monthly UI previews a draft without changing or saving notes; cancel preserves them",
+        "tags": [
+          "AI",
+          "FR-8",
+          "NFR-Errors"
+        ],
+        "seconds": 0.044849,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-31",
+        "name": "[AI][FR-8] monthly UI applies a draft only after approval, then saves through existing flow",
+        "tags": [
+          "AI",
+          "FR-8"
+        ],
+        "seconds": 0.01683,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-32",
+        "name": "[AI][FR-8][NFR-Errors] monthly UI handles failure without losing notes or leaving save disabled",
+        "tags": [
+          "AI",
+          "FR-8",
+          "NFR-Errors"
+        ],
+        "seconds": 0.015063,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-33",
+        "name": "[AI][FR-8] monthly UI refuses a stale draft when notes change during generation",
+        "tags": [
+          "AI",
+          "FR-8"
+        ],
+        "seconds": 0.015563,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-34",
+        "name": "[AI][FR-9][NFR-Privacy] coffee UI requires consent before generating and never calls AI when unchecked",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Privacy"
+        ],
+        "seconds": 0.004848,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-35",
+        "name": "[AI][FR-9] coffee UI renders suggestions as text and lets the member dismiss them",
+        "tags": [
+          "AI",
+          "FR-9"
+        ],
+        "seconds": 0.002899,
+        "result": "PASS",
+        "detail": ""
+      },
+      {
+        "id": "AI-36",
+        "name": "[AI][FR-9][NFR-Errors] coffee UI recovers from quota failures",
+        "tags": [
+          "AI",
+          "FR-9",
+          "NFR-Errors"
+        ],
+        "seconds": 0.002579,
         "result": "PASS",
         "detail": ""
       }
@@ -1390,8 +1800,8 @@
       {
         "file": "achievements.js",
         "lines": 528,
-        "covered": 317,
-        "percent": 60,
+        "covered": 326,
+        "percent": 61.7,
         "loaded": true
       },
       {
@@ -1460,8 +1870,8 @@
       {
         "file": "messages.js",
         "lines": 363,
-        "covered": 362,
-        "percent": 99.7,
+        "covered": 361,
+        "percent": 99.4,
         "loaded": true
       },
       {
@@ -1516,8 +1926,8 @@
       {
         "file": "script.js",
         "lines": 420,
-        "covered": 420,
-        "percent": 100,
+        "covered": 419,
+        "percent": 99.8,
         "loaded": true
       },
       {
@@ -1537,15 +1947,15 @@
       {
         "file": "tutorial.js",
         "lines": 200,
-        "covered": 80,
-        "percent": 40,
+        "covered": 82,
+        "percent": 41,
         "loaded": true
       }
     ],
     "total": {
       "lines": 4323,
-      "covered": 3050,
-      "percent": 70.6
+      "covered": 3059,
+      "percent": 70.8
     }
   },
   "metrics": {
@@ -1553,74 +1963,74 @@
       {
         "page": "/index.html",
         "signedIn": false,
-        "load": 168,
-        "ready": 177
+        "load": 172,
+        "ready": 174
       },
       {
         "page": "/onboarding_files/signin.html",
         "signedIn": false,
-        "load": 240,
-        "ready": 255
+        "load": 234,
+        "ready": 261
       },
       {
         "page": "/onboarding_files/create-account.html",
         "signedIn": false,
-        "load": 154,
-        "ready": 163
+        "load": 234,
+        "ready": 253
       },
       {
         "page": "/dashboard.html",
         "signedIn": true,
-        "load": 172,
-        "ready": 672
+        "load": 147,
+        "ready": 405
       },
       {
         "page": "/profile.html",
         "signedIn": true,
-        "load": 213,
-        "ready": 535
+        "load": 260,
+        "ready": 584
       },
       {
         "page": "/connect.html",
         "signedIn": true,
-        "load": 274,
-        "ready": 1280
+        "load": 190,
+        "ready": 1084
       },
       {
         "page": "/coffee.html",
         "signedIn": true,
-        "load": 211,
-        "ready": 783
+        "load": 202,
+        "ready": 710
       },
       {
         "page": "/calendar.html",
         "signedIn": true,
-        "load": 210,
-        "ready": 710
+        "load": 216,
+        "ready": 647
       },
       {
         "page": "/discuss.html",
         "signedIn": true,
-        "load": 205,
-        "ready": 510
+        "load": 237,
+        "ready": 540
       },
       {
         "page": "/learn.html",
         "signedIn": true,
-        "load": 234,
-        "ready": 541
+        "load": 183,
+        "ready": 453
       },
       {
         "page": "/messages.html",
         "signedIn": true,
-        "load": 216,
-        "ready": 784
+        "load": 271,
+        "ready": 777
       },
       {
         "page": "/cohorts.html",
         "signedIn": true,
-        "load": 223,
-        "ready": 575
+        "load": 204,
+        "ready": 528
       }
     ],
     "contrast": [

@@ -1,7 +1,7 @@
 {
   "name": "ceoxb-tests",
   "private": true,
-  "description": "Automated tests for CEO XB (unit, database, security, system, non-functional).",
+  "description": "Automated tests for CEO XB (unit, database, security, system, non-functional, AI features).",
   "type": "module",
   "scripts": {
     "test": "node run-all.mjs",
@@ -9,7 +9,8 @@
     "test:db": "node run-all.mjs db",
     "test:security": "node run-all.mjs security",
     "test:system": "node run-all.mjs system",
-    "test:nonfunctional": "node run-all.mjs nonfunctional"
+    "test:nonfunctional": "node run-all.mjs nonfunctional",
+    "test:ai": "node run-all.mjs ai"
   },
   "devDependencies": {
     "@supabase/supabase-js": "2.45.4",

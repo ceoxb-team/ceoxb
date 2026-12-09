@@ -16,7 +16,11 @@ const SUITES = {
   security: "Security tests",
   system: "System tests",
   nonfunctional: "Non-functional tests",
+  ai: "AI feature tests",
 };
+
+// Rachit's AI assistant tests live next to this folder's suites, not inside one
+const SUITE_FILES = { ai: [path.join(TESTS_DIR, "ai-assistant.test.mjs")] };
 
 const args = process.argv.slice(2);
 const withCaptcha = args.includes("--captcha");
@@ -37,7 +41,8 @@ const startedAt = new Date();
 try {
   for (const suite of suites) {
     const dir = path.join(TESTS_DIR, suite);
-    const files = fs.readdirSync(dir).filter((f) => f.endsWith(".test.mjs")).sort().map((f) => path.join(dir, f));
+    const files = SUITE_FILES[suite] ||
+      fs.readdirSync(dir).filter((f) => f.endsWith(".test.mjs")).sort().map((f) => path.join(dir, f));
 
     const env = { ...process.env };
     if (suite === "system" && withCaptcha) {
@@ -69,7 +74,7 @@ try {
     await captchaTestMode(false);
   }
   stopServer();
-  if (suites.some((s) => s !== "unit")) {
+  if (suites.some((s) => s !== "unit" && s !== "ai")) {
     const removed = await cleanupTestData().catch((e) => ({ error: e.message }));
     console.log("\nCleanup:", JSON.stringify(removed));
   }

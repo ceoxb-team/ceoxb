@@ -1,6 +1,6 @@
 # CEO XB test results
 
-- **Run:** mxfk2yht, 2026-12-09 03:15 UTC
+- **Run:** mxfnrexa, 2026-12-09 04:58 UTC
 - **Site tested:** http://localhost:3000 (performance measured on https://ceoxb.pages.dev)
 - **Backend:** live Supabase project; every test account and record is temporary and deleted afterwards
 - **Captcha submission test (ST-04):** run with Google's test keys
@@ -14,7 +14,8 @@
 | Security tests | 12 | 12 | 0 | 0 |
 | System tests | 28 | 28 | 0 | 0 |
 | Non-functional tests | 5 | 5 | 0 | 0 |
-| **Total** | **129** | **129** | **0** | **0** |
+| AI feature tests | 36 | 36 | 0 | 0 |
+| **Total** | **165** | **165** | **0** | **0** |
 
 ## Requirement coverage
 
@@ -27,23 +28,24 @@
 | FR-5 Direct messages | Built | UT-10, UT-11, DB-19, DB-20, DB-21, DB-22, DB-23, DB-24, DB-25, DB-26, DB-27, DB-28, DB-30, SEC-08, SEC-09, ST-18, ST-19, ST-20, ST-21, ST-22 | All pass |
 | FR-6 Group chat (cohort chat, discussions) | Built | DB-37, DB-44, ST-13, ST-16, ST-17 | All pass |
 | FR-7 Group assignment | Built | DB-17, DB-43, ST-17, ST-28 | All pass |
-| FR-8 Monthly KPI check-in | Built | DB-45, ST-11 | All pass |
-| FR-9 Coffee chats | Built | DB-46, ST-14 | All pass |
+| FR-8 Monthly KPI check-in | Built | DB-45, ST-11, AI-02, AI-30, AI-31, AI-32, AI-33 | All pass |
+| FR-9 Coffee chats | Built | DB-46, ST-14, AI-16, AI-17, AI-18, AI-19, AI-20, AI-21, AI-34, AI-35, AI-36 | All pass |
 | FR-10 Notifications | Partly built (in-app unread badges; no emails yet) | DB-25, ST-19 | All pass |
 | FR-11 Admin dashboard | Built | UT-31, UT-32, UT-33, UT-34, UT-35, UT-36, UT-37, UT-07, UT-09, UT-12, DB-07, DB-08, DB-12, DB-13, DB-14, DB-15, DB-16, DB-16b, DB-17, DB-18, DB-31, DB-32, ST-05, ST-10, ST-23, ST-26, ST-27 | All pass |
 | FR-12 Free trial, subscription, discount codes | Not built | - | Test specification only |
 | FR-13 Events | Partly built (personal events, cohort meetings) | ST-15 | All pass |
 | FR-14 Educational content | Built | UT-08, DB-34, DB-35, DB-36, ST-24, ST-25 | All pass |
-| FR-15 AI check-in summary | Not built (unmerged branch) | - | Test specification only |
+| FR-15 AI check-in summary for facilitators | Not built (the member AI assistant below is a different feature) | - | Test specification only |
 | FR-16 AI coffee-chat matching | Not built | - | Test specification only |
-| NFR-Security Role-based access, invite-only, abuse limits | Built | UT-31, UT-35, UT-24, UT-06, UT-18, UT-19, UT-20, UT-22, DB-01, DB-02, DB-03, DB-04, DB-05, DB-09, DB-10, DB-11, DB-15, DB-16b, DB-20, DB-23, DB-26, DB-30, DB-35, DB-41, DB-42, SEC-01, SEC-03, SEC-04, SEC-05, SEC-07, SEC-10, SEC-12, ST-03, ST-08, ST-09, ST-25, ST-27 | All pass |
-| NFR-Privacy Pending applicants and private data never shown to the wrong people | Built | DB-07, DB-22, DB-29, DB-33, DB-38, DB-39, DB-44, SEC-02, SEC-06, SEC-08, SEC-09, SEC-11, ST-13 | All pass |
+| AI Assistant: monthly-update draft and coffee-chat agenda (added feature) | Built | AI-01, AI-02, AI-03, AI-04, AI-05, AI-06, AI-07, AI-08, AI-09, AI-10, AI-11, AI-12, AI-13, AI-14, AI-15, AI-16, AI-17, AI-18, AI-19, AI-20, AI-21, AI-22, AI-23, AI-24, AI-25, AI-26, AI-27, AI-28, AI-29, AI-30, AI-31, AI-32, AI-33, AI-34, AI-35, AI-36 | All pass |
+| NFR-Security Role-based access, invite-only, abuse limits | Built | UT-31, UT-35, UT-24, UT-06, UT-18, UT-19, UT-20, UT-22, DB-01, DB-02, DB-03, DB-04, DB-05, DB-09, DB-10, DB-11, DB-15, DB-16b, DB-20, DB-23, DB-26, DB-30, DB-35, DB-41, DB-42, SEC-01, SEC-03, SEC-04, SEC-05, SEC-07, SEC-10, SEC-12, ST-03, ST-08, ST-09, ST-25, ST-27, AI-03, AI-04, AI-05, AI-06, AI-07, AI-08, AI-09, AI-10, AI-11, AI-12, AI-13, AI-14, AI-15, AI-16, AI-17, AI-18, AI-19, AI-20, AI-29 | All pass |
+| NFR-Privacy Pending applicants and private data never shown to the wrong people | Built | DB-07, DB-22, DB-29, DB-33, DB-38, DB-39, DB-44, SEC-02, SEC-06, SEC-08, SEC-09, SEC-11, ST-13, AI-01, AI-02, AI-07, AI-21, AI-34 | All pass |
 | NFR-Performance Main pages load in under 3 seconds | Built | NF-01, NF-02 | All pass |
 | NFR-Accessibility WCAG AA contrast (4.5:1) | Built | NF-03 | All pass |
 | NFR-Mobile Works on phone-sized screens | Built | NF-04 | All pass |
-| NFR-Errors Clear errors when something fails | Built | UT-29, UT-21, NF-05 | All pass |
+| NFR-Errors Clear errors when something fails | Built | UT-29, UT-21, NF-05, AI-22, AI-23, AI-24, AI-25, AI-26, AI-27, AI-28, AI-30, AI-32, AI-36 | All pass |
 
-Built or partly built requirements covered by at least one test: **13 of 13**.
+Built or partly built requirements covered by at least one test: **14 of 14**.
 
 ## Screen (GUI) coverage
 
@@ -102,7 +104,7 @@ Measured by the browser (V8) while the system tests ran. A line counts as covere
 
 | File | Code lines | Covered | Coverage |
 | --- | ---: | ---: | ---: |
-| achievements.js | 528 | 317 | 60% |
+| achievements.js | 528 | 326 | 61.7% |
 | admin-tools.js | 338 | 257 | 76% |
 | admin.js | 162 | 162 | 100% |
 | ai-assistant.js | 87 | 1 | 1.1% |
@@ -112,7 +114,7 @@ Measured by the browser (V8) while the system tests ran. A line counts as covere
 | cohort.js | 423 | 239 | 56.5% |
 | discuss.js | 234 | 171 | 73.1% |
 | learn-ui.js | 96 | 58 | 60.4% |
-| messages.js | 363 | 362 | 99.7% |
+| messages.js | 363 | 361 | 99.4% |
 | monthly-update.js | 162 | 107 | 66% |
 | onboarding_files/application-review.js | 78 | 60 | 76.9% |
 | onboarding_files/auth.js | 161 | 72 | 44.7% |
@@ -120,30 +122,30 @@ Measured by the browser (V8) while the system tests ran. A line counts as covere
 | profile-crop.js | 150 | 98 | 65.3% |
 | profile-linkedin.js | 46 | 17 | 37% |
 | resources.js | 71 | 64 | 90.1% |
-| script.js | 420 | 420 | 100% |
+| script.js | 420 | 419 | 99.8% |
 | supabase.js | 28 | 25 | 89.3% |
 | theme.js | 39 | 31 | 79.5% |
-| tutorial.js | 200 | 80 | 40% |
-| **Total** | **4323** | **3050** | **70.6%** |
+| tutorial.js | 200 | 82 | 41% |
+| **Total** | **4323** | **3059** | **70.8%** |
 
-Notes: the three Edge Functions (server code) are covered by unit tests UT-13 to UT-37 instead. For `set-password.js`, the browser cannot measure the save step because the page changes right after it; ST-06 verifies that step works. Lower numbers mostly come from paths the tests don't use, such as the email-code sign-in, LinkedIn import, the guided tour and achievement badges.
+Notes: the three Edge Functions (server code) are covered by unit tests UT-13 to UT-37 instead, and the AI assistant (`ai-assistant.js` and its Edge Function) by AI-01 to AI-36, which use a stand-in for Gemini so no real AI calls are made. For `set-password.js`, the browser cannot measure the save step because the page changes right after it; ST-06 verifies that step works. Lower numbers mostly come from paths the tests don't use, such as the email-code sign-in, LinkedIn import, the guided tour and achievement badges.
 
 ## Performance (live site)
 
 | Page | Signed in | Page load (ms) | Ready with data (ms) | Under 3 s |
 | --- | --- | ---: | ---: | --- |
-| /index.html | No | 168 | 177 | Yes |
-| /onboarding_files/signin.html | No | 240 | 255 | Yes |
-| /onboarding_files/create-account.html | No | 154 | 163 | Yes |
-| /dashboard.html | Yes | 172 | 672 | Yes |
-| /profile.html | Yes | 213 | 535 | Yes |
-| /connect.html | Yes | 274 | 1280 | Yes |
-| /coffee.html | Yes | 211 | 783 | Yes |
-| /calendar.html | Yes | 210 | 710 | Yes |
-| /discuss.html | Yes | 205 | 510 | Yes |
-| /learn.html | Yes | 234 | 541 | Yes |
-| /messages.html | Yes | 216 | 784 | Yes |
-| /cohorts.html | Yes | 223 | 575 | Yes |
+| /index.html | No | 172 | 174 | Yes |
+| /onboarding_files/signin.html | No | 234 | 261 | Yes |
+| /onboarding_files/create-account.html | No | 234 | 253 | Yes |
+| /dashboard.html | Yes | 147 | 405 | Yes |
+| /profile.html | Yes | 260 | 584 | Yes |
+| /connect.html | Yes | 190 | 1084 | Yes |
+| /coffee.html | Yes | 202 | 710 | Yes |
+| /calendar.html | Yes | 216 | 647 | Yes |
+| /discuss.html | Yes | 237 | 540 | Yes |
+| /learn.html | Yes | 183 | 453 | Yes |
+| /messages.html | Yes | 271 | 777 | Yes |
+| /cohorts.html | Yes | 204 | 528 | Yes |
 
 ## Accessibility: colour contrast (WCAG AA)
 
@@ -266,61 +268,102 @@ Pages checked: 26 (light and dark mode). Pages with contrast problems: **0**.
 
 | ID | What it checks | Covers | Result | Time (s) |
 | --- | --- | --- | --- | ---: |
-| SEC-01 | public sign-up is turned off (invite-only) | FR-1 NFR-Security | PASS | 5.00 |
-| SEC-02 | visitors cannot read any private table | NFR-Privacy | PASS | 1.11 |
-| SEC-03 | applications cannot be inserted directly, only through the captcha function | FR-1 NFR-Security | PASS | 0.14 |
-| SEC-04 | the live application function rejects bad captchas and missing fields; the honeypot saves nothing | FR-1 NFR-Security | PASS | 0.55 |
-| SEC-05 | only admins can approve applications or resend invites | FR-2 NFR-Security | PASS | 2.23 |
-| SEC-06 | signed-in accounts that are not approved see nothing | FR-3 NFR-Privacy | PASS | 0.38 |
-| SEC-07 | members cannot give themselves a different role | NFR-Security | PASS | 0.38 |
-| SEC-08 | direct messages are visible only to the two people in the conversation | FR-5 NFR-Privacy | PASS | 0.62 |
-| SEC-09 | live message updates reach only the participants | FR-5 NFR-Privacy | PASS | 5.95 |
-| SEC-10 | profile pictures are private: public links fail, members get expiring signed links | FR-4 NFR-Security | PASS | 1.77 |
-| SEC-11 | experts (guest speakers) cannot see members, check-ins or messages | NFR-Privacy | PASS | 0.54 |
+| SEC-01 | public sign-up is turned off (invite-only) | FR-1 NFR-Security | PASS | 4.84 |
+| SEC-02 | visitors cannot read any private table | NFR-Privacy | PASS | 0.99 |
+| SEC-03 | applications cannot be inserted directly, only through the captcha function | FR-1 NFR-Security | PASS | 0.11 |
+| SEC-04 | the live application function rejects bad captchas and missing fields; the honeypot saves nothing | FR-1 NFR-Security | PASS | 0.59 |
+| SEC-05 | only admins can approve applications or resend invites | FR-2 NFR-Security | PASS | 2.35 |
+| SEC-06 | signed-in accounts that are not approved see nothing | FR-3 NFR-Privacy | PASS | 0.35 |
+| SEC-07 | members cannot give themselves a different role | NFR-Security | PASS | 0.48 |
+| SEC-08 | direct messages are visible only to the two people in the conversation | FR-5 NFR-Privacy | PASS | 0.58 |
+| SEC-09 | live message updates reach only the participants | FR-5 NFR-Privacy | PASS | 5.97 |
+| SEC-10 | profile pictures are private: public links fail, members get expiring signed links | FR-4 NFR-Security | PASS | 2.69 |
+| SEC-11 | experts (guest speakers) cannot see members, check-ins or messages | NFR-Privacy | PASS | 0.76 |
 | SEC-12 | the live site sends security headers (no framing, no sniffing, HTTPS only) | NFR-Security | PASS | 0.37 |
 
 ### System tests
 
 | ID | What it checks | Covers | Result | Time (s) |
 | --- | --- | --- | --- | ---: |
-| ST-01 | the home page loads and links to the application | FR-1 S1 | PASS | 1.73 |
-| ST-02 | an applicant completes every step and sees their answers before submitting | FR-1 S2 S12 | PASS | 2.22 |
-| ST-03 | submitting without ticking &quot;I'm not a robot&quot; shows an error and saves nothing | FR-1 NFR-Security S12 | PASS | 1.60 |
-| ST-04 | a real submission with the captcha reaches the thank-you page and is saved as pending | FR-1 S12 | PASS | 4.74 |
-| ST-05 | an admin approves the application, which creates the account and emails an invite | FR-2 FR-11 S13 | PASS | 7.17 |
-| ST-06 | the invite link opens Set password, and the new member signs in | FR-2 FR-3 S14 | PASS | 6.76 |
-| ST-07 | an admin declines an application: no account is created | FR-2 S13 | PASS | 5.06 |
-| ST-08 | a signed-in account that is not approved is turned away | FR-3 NFR-Security S3 S11 | PASS | 3.17 |
-| ST-09 | visitors who open a member page are sent to sign in (with and without .html) | NFR-Security S4 | PASS | 4.13 |
-| ST-10 | members sign in to the dashboard; the Admin link and page are only for admins | FR-3 FR-11 S3 S4 | PASS | 6.74 |
-| ST-11 | a member saves their monthly update (win, focus, ask) | FR-8 S4 | PASS | 3.68 |
-| ST-12 | a member uploads and crops a profile photo and edits their profile | FR-4 S5 | PASS | 4.33 |
-| ST-13 | the Connect directory lists approved members with complete profiles, never applicants, and search filters it | FR-4 FR-6 NFR-Privacy S6 | PASS | 4.68 |
-| ST-14 | a member requests a coffee chat and the other member sees it | FR-9 S7 | PASS | 8.61 |
-| ST-15 | a member adds a personal event to the calendar | FR-13 S8 | PASS | 3.41 |
-| ST-16 | a member posts a discussion that other members can see | FR-6 S10 | PASS | 6.85 |
-| ST-17 | cohort members see their cohort and chat with it | FR-6 FR-7 S15 | PASS | 4.93 |
-| ST-18 | a member opens a conversation from a link and sends a message | FR-5 S16 | PASS | 9.16 |
-| ST-19 | the other member sees the conversation with an unread badge, then replies | FR-5 FR-10 S16 | PASS | 1.42 |
-| ST-20 | new messages appear live for the other person without reloading | FR-5 S16 | PASS | 1.23 |
-| ST-21 | the sender deletes a message and it disappears for both people | FR-5 S16 | PASS | 1.10 |
-| ST-22 | clearing a conversation empties it for that person only | FR-5 S16 | PASS | 1.34 |
-| ST-23 | an admin posts an announcement and members see it on their dashboard | FR-11 S13 S4 | PASS | 9.38 |
-| ST-24 | an admin adds a learning resource and members see it on Learn | FR-14 S13 S9 | PASS | 6.75 |
-| ST-25 | resources with insecure (http) links are refused | FR-14 NFR-Security S13 | PASS | 5.33 |
-| ST-26 | an admin changes a member's role in the Members list | FR-11 S13 | PASS | 5.03 |
-| ST-27 | an admin removes a member's access and they can no longer get in | FR-11 NFR-Security S13 | PASS | 5.80 |
-| ST-28 | an admin creates a cohort and assigns a member to it | FR-7 S15 | PASS | 5.68 |
+| ST-01 | the home page loads and links to the application | FR-1 S1 | PASS | 1.95 |
+| ST-02 | an applicant completes every step and sees their answers before submitting | FR-1 S2 S12 | PASS | 2.07 |
+| ST-03 | submitting without ticking &quot;I'm not a robot&quot; shows an error and saves nothing | FR-1 NFR-Security S12 | PASS | 1.81 |
+| ST-04 | a real submission with the captcha reaches the thank-you page and is saved as pending | FR-1 S12 | PASS | 4.89 |
+| ST-05 | an admin approves the application, which creates the account and emails an invite | FR-2 FR-11 S13 | PASS | 8.11 |
+| ST-06 | the invite link opens Set password, and the new member signs in | FR-2 FR-3 S14 | PASS | 5.87 |
+| ST-07 | an admin declines an application: no account is created | FR-2 S13 | PASS | 5.68 |
+| ST-08 | a signed-in account that is not approved is turned away | FR-3 NFR-Security S3 S11 | PASS | 3.42 |
+| ST-09 | visitors who open a member page are sent to sign in (with and without .html) | NFR-Security S4 | PASS | 4.28 |
+| ST-10 | members sign in to the dashboard; the Admin link and page are only for admins | FR-3 FR-11 S3 S4 | PASS | 6.57 |
+| ST-11 | a member saves their monthly update (win, focus, ask) | FR-8 S4 | PASS | 3.49 |
+| ST-12 | a member uploads and crops a profile photo and edits their profile | FR-4 S5 | PASS | 4.46 |
+| ST-13 | the Connect directory lists approved members with complete profiles, never applicants, and search filters it | FR-4 FR-6 NFR-Privacy S6 | PASS | 4.58 |
+| ST-14 | a member requests a coffee chat and the other member sees it | FR-9 S7 | PASS | 8.73 |
+| ST-15 | a member adds a personal event to the calendar | FR-13 S8 | PASS | 3.55 |
+| ST-16 | a member posts a discussion that other members can see | FR-6 S10 | PASS | 6.83 |
+| ST-17 | cohort members see their cohort and chat with it | FR-6 FR-7 S15 | PASS | 4.34 |
+| ST-18 | a member opens a conversation from a link and sends a message | FR-5 S16 | PASS | 11.09 |
+| ST-19 | the other member sees the conversation with an unread badge, then replies | FR-5 FR-10 S16 | PASS | 1.93 |
+| ST-20 | new messages appear live for the other person without reloading | FR-5 S16 | PASS | 1.78 |
+| ST-21 | the sender deletes a message and it disappears for both people | FR-5 S16 | PASS | 0.38 |
+| ST-22 | clearing a conversation empties it for that person only | FR-5 S16 | PASS | 1.37 |
+| ST-23 | an admin posts an announcement and members see it on their dashboard | FR-11 S13 S4 | PASS | 9.28 |
+| ST-24 | an admin adds a learning resource and members see it on Learn | FR-14 S13 S9 | PASS | 7.48 |
+| ST-25 | resources with insecure (http) links are refused | FR-14 NFR-Security S13 | PASS | 5.42 |
+| ST-26 | an admin changes a member's role in the Members list | FR-11 S13 | PASS | 5.30 |
+| ST-27 | an admin removes a member's access and they can no longer get in | FR-11 NFR-Security S13 | PASS | 6.24 |
+| ST-28 | an admin creates a cohort and assigns a member to it | FR-7 S15 | PASS | 5.73 |
 
 ### Non-functional tests
 
 | ID | What it checks | Covers | Result | Time (s) |
 | --- | --- | --- | --- | ---: |
-| NF-01 | public pages on the live site load in under 3 seconds | NFR-Performance | PASS | 4.75 |
-| NF-02 | member pages on the live site load with their data in under 3 seconds | NFR-Performance | PASS | 14.76 |
-| NF-03 | text meets WCAG AA colour contrast (4.5:1) on every main page, light and dark mode | NFR-Accessibility | PASS | 45.61 |
-| NF-04 | every main page fits a phone screen (no sideways scrolling) | NFR-Mobile | PASS | 14.08 |
+| NF-01 | public pages on the live site load in under 3 seconds | NFR-Performance | PASS | 4.61 |
+| NF-02 | member pages on the live site load with their data in under 3 seconds | NFR-Performance | PASS | 13.79 |
+| NF-03 | text meets WCAG AA colour contrast (4.5:1) on every main page, light and dark mode | NFR-Accessibility | PASS | 45.84 |
+| NF-04 | every main page fits a phone screen (no sideways scrolling) | NFR-Mobile | PASS | 14.07 |
 | NF-05 | a wrong password shows a clear error message | NFR-Errors S3 | PASS | 1.95 |
+
+### AI feature tests
+
+| ID | What it checks | Covers | Result | Time (s) |
+| --- | --- | --- | --- | ---: |
+| AI-01 | provider diagnostics exclude secrets, messages and unrecognized codes | AI NFR-Privacy | PASS | 0.03 |
+| AI-02 | monthly draft uses only submitted notes and never writes an update | AI FR-8 NFR-Privacy | PASS | 0.00 |
+| AI-03 | missing authorization is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-04 | invalid session is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-05 | unapproved account is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-06 | failed membership check is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-07 | missing consent is rejected before contacting Gemini | AI NFR-Security NFR-Privacy | PASS | 0.00 |
+| AI-08 | unsupported task is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-09 | invalid JSON is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-10 | oversized request is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-11 | blank notes is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-12 | long field is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-13 | missing provider key is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-14 | rate limited is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-15 | missing migration is rejected before contacting Gemini | AI NFR-Security | PASS | 0.00 |
+| AI-16 | invalid chat ID is rejected before contacting Gemini | AI FR-9 NFR-Security | PASS | 0.00 |
+| AI-17 | other person's chat is rejected before contacting Gemini | AI FR-9 NFR-Security | PASS | 0.00 |
+| AI-18 | inaccessible chat is rejected before contacting Gemini | AI FR-9 NFR-Security | PASS | 0.00 |
+| AI-19 | unaccepted chat is rejected before contacting Gemini | AI FR-9 NFR-Security | PASS | 0.00 |
+| AI-20 | cancelled chat is rejected before contacting Gemini | AI FR-9 NFR-Security | PASS | 0.00 |
+| AI-21 | coffee agenda excludes names, contact details, and chat messages | AI FR-9 NFR-Privacy | PASS | 0.00 |
+| AI-22 | provider quota produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-23 | provider failure produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-24 | provider timeout produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-25 | malformed draft produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-26 | overlong output produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-27 | blocked output produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-28 | truncated output produces a safe error | AI NFR-Errors | PASS | 0.00 |
+| AI-29 | CORS preflight and unsupported HTTP methods do not call AI | AI NFR-Security | PASS | 0.00 |
+| AI-30 | monthly UI previews a draft without changing or saving notes; cancel preserves them | AI FR-8 NFR-Errors | PASS | 0.04 |
+| AI-31 | monthly UI applies a draft only after approval, then saves through existing flow | AI FR-8 | PASS | 0.02 |
+| AI-32 | monthly UI handles failure without losing notes or leaving save disabled | AI FR-8 NFR-Errors | PASS | 0.02 |
+| AI-33 | monthly UI refuses a stale draft when notes change during generation | AI FR-8 | PASS | 0.02 |
+| AI-34 | coffee UI requires consent before generating and never calls AI when unchecked | AI FR-9 NFR-Privacy | PASS | 0.00 |
+| AI-35 | coffee UI renders suggestions as text and lets the member dismiss them | AI FR-9 | PASS | 0.00 |
+| AI-36 | coffee UI recovers from quota failures | AI FR-9 NFR-Errors | PASS | 0.00 |
 
 ## Screenshots
 

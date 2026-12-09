@@ -1,50 +1,50 @@
-CEO XB tests · run mxfk2yht · site http://localhost:3000
+CEO XB tests · run mxfnrexa · site http://localhost:3000
 
 
 === Unit tests ===
-(node:23556) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(node:14276) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-✔ UT-31 [FR-11][NFR-Security] only admins can resend invites (48.2766ms)
-✔ UT-32 [FR-11] the request must name a real action and a valid user id (3.7252ms)
-✔ UT-33 [FR-11] people without a role can't be re-invited (2.0687ms)
-✔ UT-34 [FR-11] members who already set up their account aren't emailed (2.5541ms)
-✔ UT-35 [FR-11][NFR-Security] only one resend per member every 10 minutes (1.7598ms)
-✔ UT-36 [FR-11] an unaccepted invite is sent again as an invite (1.7626ms)
-✔ UT-37 [FR-11] an accepted invite without a password gets a set-password email instead (1.5406ms)
-(node:6244) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+✔ UT-31 [FR-11][NFR-Security] only admins can resend invites (49.2655ms)
+✔ UT-32 [FR-11] the request must name a real action and a valid user id (3.4939ms)
+✔ UT-33 [FR-11] people without a role can't be re-invited (2.6837ms)
+✔ UT-34 [FR-11] members who already set up their account aren't emailed (2.8478ms)
+✔ UT-35 [FR-11][NFR-Security] only one resend per member every 10 minutes (1.7788ms)
+✔ UT-36 [FR-11] an unaccepted invite is sent again as an invite (1.6553ms)
+✔ UT-37 [FR-11] an accepted invite without a password gets a set-password email instead (1.6816ms)
+(node:19388) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-✔ UT-23 [FR-2] signed-out callers are refused (47.7558ms)
-✔ UT-24 [FR-2][NFR-Security] members who aren't admins are refused (2.4464ms)
-✔ UT-25 [FR-2] bad input is rejected (4.9387ms)
-✔ UT-26 [FR-2] an application that was already reviewed can't be reviewed again (3.0597ms)
-✔ UT-27 [FR-2] approving invites the applicant to the set-password page and grants member (4.1899ms)
-✔ UT-28 [FR-2] declining sends no email (1.8822ms)
-✔ UT-29 [FR-2][NFR-Errors] if the invite email fails, the application goes back to pending (1.7691ms)
-✔ UT-30 [FR-2] approvals are refused until SITE_URL is configured (2.1518ms)
-✔ UT-01 [FR-4] getAvatarPath keeps a stored file path as is (1.5684ms)
-✔ UT-02 [FR-4] getAvatarPath converts an old public URL to a private path (0.6246ms)
-✔ UT-03 [FR-4] getAvatarPath decodes spaces and rejects broken values (0.6311ms)
-✔ UT-04 [FR-4] getAvatarUrls returns signed URLs in the same order, blank for missing pictures (1.2322ms)
-✔ UT-05 [FR-4] getAvatarUrls makes no request when nobody has a picture, and fails safe on errors (1.3652ms)
-✔ UT-06 [NFR-Security] page guard recognises member pages with and without .html (3.2389ms)
-✔ UT-07 [FR-11] admin page only links applicants' http(s) addresses (1.4693ms)
-✔ UT-08 [FR-14] resources only accept secure https links (admin form and Learn page) (2.1987ms)
-✔ UT-09 [FR-11] admin errors show database messages written for people, hide the rest (1.043ms)
-✔ UT-10 [FR-5] messages show the spam-limit message and hide other errors (1.0474ms)
-✔ UT-11 [FR-5] message times show only the time today and the date on other days (13.4179ms)
-✔ UT-12 [FR-11] member list shows 'Never' for members who never signed in (1.0901ms)
-(node:18460) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+✔ UT-23 [FR-2] signed-out callers are refused (48.3194ms)
+✔ UT-24 [FR-2][NFR-Security] members who aren't admins are refused (2.3249ms)
+✔ UT-25 [FR-2] bad input is rejected (4.3127ms)
+✔ UT-26 [FR-2] an application that was already reviewed can't be reviewed again (3.3344ms)
+✔ UT-27 [FR-2] approving invites the applicant to the set-password page and grants member (3.2591ms)
+✔ UT-28 [FR-2] declining sends no email (2.3291ms)
+✔ UT-29 [FR-2][NFR-Errors] if the invite email fails, the application goes back to pending (1.8216ms)
+✔ UT-30 [FR-2] approvals are refused until SITE_URL is configured (1.6124ms)
+✔ UT-01 [FR-4] getAvatarPath keeps a stored file path as is (1.5102ms)
+✔ UT-02 [FR-4] getAvatarPath converts an old public URL to a private path (0.6369ms)
+✔ UT-03 [FR-4] getAvatarPath decodes spaces and rejects broken values (0.617ms)
+✔ UT-04 [FR-4] getAvatarUrls returns signed URLs in the same order, blank for missing pictures (1.2583ms)
+✔ UT-05 [FR-4] getAvatarUrls makes no request when nobody has a picture, and fails safe on errors (1.4397ms)
+✔ UT-06 [NFR-Security] page guard recognises member pages with and without .html (3.4446ms)
+✔ UT-07 [FR-11] admin page only links applicants' http(s) addresses (0.9199ms)
+✔ UT-08 [FR-14] resources only accept secure https links (admin form and Learn page) (1.3231ms)
+✔ UT-09 [FR-11] admin errors show database messages written for people, hide the rest (0.9271ms)
+✔ UT-10 [FR-5] messages show the spam-limit message and hide other errors (0.9393ms)
+✔ UT-11 [FR-5] message times show only the time today and the date on other days (13.1552ms)
+✔ UT-12 [FR-11] member list shows 'Never' for members who never signed in (1.0454ms)
+(node:21052) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-✔ UT-13 [FR-1] a complete application with a valid captcha is saved (48.3516ms)
-✔ UT-14 [FR-1] extra fields such as status are ignored (2.1851ms)
-✔ UT-15 [FR-1] a missing required field is rejected before the captcha check (2.1604ms)
-✔ UT-16 [FR-1] fields over the length limit are rejected (2.6772ms)
-✔ UT-17 [FR-1] an invalid email address is rejected (2.7221ms)
-✔ UT-18 [NFR-Security] a failed or missing captcha is rejected and nothing is saved (5.9353ms)
-✔ UT-19 [NFR-Security] the hidden honeypot field fakes success without saving (1.8681ms)
-✔ UT-20 [NFR-Security] database rate limits become a friendly 429 error (4.0511ms)
-✔ UT-21 [NFR-Errors] other failures return a generic message, not internal details (3.2727ms)
-✔ UT-22 [NFR-Security] only POST with valid JSON is accepted (1.5689ms)
+✔ UT-13 [FR-1] a complete application with a valid captcha is saved (48.7707ms)
+✔ UT-14 [FR-1] extra fields such as status are ignored (2.7248ms)
+✔ UT-15 [FR-1] a missing required field is rejected before the captcha check (2.1289ms)
+✔ UT-16 [FR-1] fields over the length limit are rejected (2.7624ms)
+✔ UT-17 [FR-1] an invalid email address is rejected (1.9676ms)
+✔ UT-18 [NFR-Security] a failed or missing captcha is rejected and nothing is saved (5.2425ms)
+✔ UT-19 [NFR-Security] the hidden honeypot field fakes success without saving (1.867ms)
+✔ UT-20 [NFR-Security] database rate limits become a friendly 429 error (3.877ms)
+✔ UT-21 [NFR-Errors] other failures return a generic message, not internal details (3.1516ms)
+✔ UT-22 [NFR-Security] only POST with valid JSON is accepted (1.6559ms)
 ℹ tests 37
 ℹ suites 0
 ℹ pass 37
@@ -52,66 +52,66 @@ CEO XB tests · run mxfk2yht · site http://localhost:3000
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 485.3548
+ℹ duration_ms 494.5531
 
 === Database tests ===
 ▶ 01_applications.test.sql
-  ✔ DB-01 [FR-1][NFR-Security] visitors cannot insert applications directly (only the Edge Function can) (0.7315ms)
-  ✔ DB-02 [FR-1][NFR-Security] signed-in members cannot insert applications directly either (0.1836ms)
-  ✔ DB-03 [FR-1][NFR-Security] new applications are always saved as pending, whatever is sent (0.2138ms)
-  ✔ DB-04 [NFR-Security] one application per email per day, any capitalisation (rate limit RL001) (0.2045ms)
-  ✔ DB-05 [NFR-Security] at most 30 applications per hour overall (rate limit RL002) (0.0978ms)
-  ✔ DB-06 [FR-1] invalid emails, overlong fields and unknown statuses are refused by constraints (0.1115ms)
-  ✔ DB-07 [FR-11][NFR-Privacy] members and visitors cannot see any applications (0.1307ms)
-  ✔ DB-08 [FR-11] admins can see applications to review them (0.1513ms)
-✔ 01_applications.test.sql (1025.9708ms)
+  ✔ DB-01 [FR-1][NFR-Security] visitors cannot insert applications directly (only the Edge Function can) (0.7876ms)
+  ✔ DB-02 [FR-1][NFR-Security] signed-in members cannot insert applications directly either (0.1562ms)
+  ✔ DB-03 [FR-1][NFR-Security] new applications are always saved as pending, whatever is sent (0.0816ms)
+  ✔ DB-04 [NFR-Security] one application per email per day, any capitalisation (rate limit RL001) (0.1384ms)
+  ✔ DB-05 [NFR-Security] at most 30 applications per hour overall (rate limit RL002) (0.0816ms)
+  ✔ DB-06 [FR-1] invalid emails, overlong fields and unknown statuses are refused by constraints (0.0688ms)
+  ✔ DB-07 [FR-11][NFR-Privacy] members and visitors cannot see any applications (0.1094ms)
+  ✔ DB-08 [FR-11] admins can see applications to review them (0.1295ms)
+✔ 01_applications.test.sql (992.8295ms)
 ▶ 02_roles.test.sql
-  ✔ DB-09 [FR-3][NFR-Security] is_member() is true only for member, facilitator and admin (0.21ms)
-  ✔ DB-10 [NFR-Security] members cannot make themselves admin (0.0444ms)
-  ✔ DB-11 [NFR-Security] accounts without a role cannot grant themselves one (0.0325ms)
-  ✔ DB-12 [FR-11] only admins can list members (0.0282ms)
-  ✔ DB-13 [FR-11] admins can change another member's role (0.0287ms)
-  ✔ DB-14 [FR-11] only the four real roles can be given (0.0277ms)
-  ✔ DB-15 [FR-11][NFR-Security] admins cannot change or remove their own role (0.027ms)
-  ✔ DB-16 [FR-11] an admin can remove another admin while at least one admin remains (0.0256ms)
-  ✔ DB-16b [FR-11][NFR-Security] the last admin can never be removed (role guard trigger) (0.0229ms)
-  ✔ DB-17 [FR-11][FR-7] removing a member also removes their role and cohort memberships (0.0244ms)
-  ✔ DB-18 [FR-11] the set-up check used by Resend invite is not callable from the website (0.024ms)
-✔ 02_roles.test.sql (665.7699ms)
+  ✔ DB-09 [FR-3][NFR-Security] is_member() is true only for member, facilitator and admin (0.2043ms)
+  ✔ DB-10 [NFR-Security] members cannot make themselves admin (0.0431ms)
+  ✔ DB-11 [NFR-Security] accounts without a role cannot grant themselves one (0.0312ms)
+  ✔ DB-12 [FR-11] only admins can list members (0.0253ms)
+  ✔ DB-13 [FR-11] admins can change another member's role (0.0223ms)
+  ✔ DB-14 [FR-11] only the four real roles can be given (0.0226ms)
+  ✔ DB-15 [FR-11][NFR-Security] admins cannot change or remove their own role (0.0243ms)
+  ✔ DB-16 [FR-11] an admin can remove another admin while at least one admin remains (0.0211ms)
+  ✔ DB-16b [FR-11][NFR-Security] the last admin can never be removed (role guard trigger) (0.0243ms)
+  ✔ DB-17 [FR-11][FR-7] removing a member also removes their role and cohort memberships (0.0211ms)
+  ✔ DB-18 [FR-11] the set-up check used by Resend invite is not callable from the website (0.0222ms)
+✔ 02_roles.test.sql (688.6537ms)
 ▶ 03_messages.test.sql
-  ✔ DB-19 [FR-5] a member can start a conversation, and starting it again returns the same one (0.1177ms)
-  ✔ DB-20 [FR-5][NFR-Security] members cannot message accounts that are not approved (0.0401ms)
-  ✔ DB-21 [FR-5] both people in the conversation can read the message (trimmed) (0.0299ms)
-  ✔ DB-22 [FR-5][NFR-Privacy] other members, admins, experts and visitors cannot read it (0.0252ms)
-  ✔ DB-23 [FR-5][NFR-Security] nobody can send as someone else or into a conversation they are not in (0.0289ms)
-  ✔ DB-24 [FR-5] empty and over-2000-character messages are refused (0.0317ms)
-  ✔ DB-25 [FR-5][FR-10] the unread count goes up for the recipient and back to zero once read (0.0302ms)
-  ✔ DB-26 [FR-5][NFR-Security] messages cannot be edited or deleted directly (0.0564ms)
-  ✔ DB-27 [FR-5] only the sender can delete a message for everyone, and its text is erased (0.0793ms)
-  ✔ DB-28 [FR-5] clearing a conversation hides it only for the person who cleared it (0.0344ms)
-  ✔ DB-29 [NFR-Privacy] the other person cannot see when the conversation was cleared (0.0244ms)
-  ✔ DB-30 [FR-5][NFR-Security] a member can send at most 30 messages a minute (RL003) (0.0263ms)
-✔ 03_messages.test.sql (639.1539ms)
+  ✔ DB-19 [FR-5] a member can start a conversation, and starting it again returns the same one (0.3645ms)
+  ✔ DB-20 [FR-5][NFR-Security] members cannot message accounts that are not approved (0.0711ms)
+  ✔ DB-21 [FR-5] both people in the conversation can read the message (trimmed) (0.0561ms)
+  ✔ DB-22 [FR-5][NFR-Privacy] other members, admins, experts and visitors cannot read it (0.0664ms)
+  ✔ DB-23 [FR-5][NFR-Security] nobody can send as someone else or into a conversation they are not in (0.0798ms)
+  ✔ DB-24 [FR-5] empty and over-2000-character messages are refused (0.0887ms)
+  ✔ DB-25 [FR-5][FR-10] the unread count goes up for the recipient and back to zero once read (0.0679ms)
+  ✔ DB-26 [FR-5][NFR-Security] messages cannot be edited or deleted directly (0.1911ms)
+  ✔ DB-27 [FR-5] only the sender can delete a message for everyone, and its text is erased (0.0755ms)
+  ✔ DB-28 [FR-5] clearing a conversation hides it only for the person who cleared it (0.0781ms)
+  ✔ DB-29 [NFR-Privacy] the other person cannot see when the conversation was cleared (0.0623ms)
+  ✔ DB-30 [FR-5][NFR-Security] a member can send at most 30 messages a minute (RL003) (0.0587ms)
+✔ 03_messages.test.sql (765.9191ms)
 ▶ 04_content.test.sql
-  ✔ DB-31 [FR-11] admins can post announcements, and the author is always stamped as the admin (0.7046ms)
-  ✔ DB-32 [FR-11] members can read announcements but not post, edit or delete them (0.201ms)
-  ✔ DB-33 [NFR-Privacy] accounts that are not approved cannot read announcements or resources (0.1235ms)
-  ✔ DB-34 [FR-14] admins can add a resource with an https link and a valid category (0.1317ms)
-  ✔ DB-35 [FR-14][NFR-Security] resource links must be https (no http, javascript: or data: links) (0.1119ms)
-  ✔ DB-36 [FR-14] only the four categories are allowed and titles have limits (0.0901ms)
-✔ 04_content.test.sql (578.4402ms)
+  ✔ DB-31 [FR-11] admins can post announcements, and the author is always stamped as the admin (0.3302ms)
+  ✔ DB-32 [FR-11] members can read announcements but not post, edit or delete them (0.1165ms)
+  ✔ DB-33 [NFR-Privacy] accounts that are not approved cannot read announcements or resources (0.0917ms)
+  ✔ DB-34 [FR-14] admins can add a resource with an https link and a valid category (0.0873ms)
+  ✔ DB-35 [FR-14][NFR-Security] resource links must be https (no http, javascript: or data: links) (0.0828ms)
+  ✔ DB-36 [FR-14] only the four categories are allowed and titles have limits (0.0913ms)
+✔ 04_content.test.sql (651.5217ms)
 ▶ 05_profiles_cohorts.test.sql
-  ✔ DB-37 [FR-4][FR-6] approved members can see other approved members' profiles (0.6127ms)
-  ✔ DB-38 [NFR-Privacy] pending applicants, experts and visitors cannot see member profiles (0.2169ms)
-  ✔ DB-39 [NFR-Privacy] members never see profiles of people who are not approved (0.1472ms)
-  ✔ DB-40 [FR-4] members can edit only their own profile (0.1265ms)
-  ✔ DB-41 [FR-4][NFR-Security] the profile picture bucket is private, max 2 MB, images only (0.1315ms)
-  ✔ DB-42 [FR-4][NFR-Security] members can upload a picture only into their own folder (0.6363ms)
-  ✔ DB-43 [FR-7] admins create cohorts and assign members; members see only their own cohort (0.1112ms)
-  ✔ DB-44 [FR-6][NFR-Privacy] only cohort members can read and post in the cohort chat (0.0845ms)
-  ✔ DB-45 [FR-8] members submit their own monthly check-in, in the right format, and cannot write anyone else's (0.109ms)
-  ✔ DB-46 [FR-9] coffee chats: members can request other members, never themselves, and only the two people see it (0.0819ms)
-✔ 05_profiles_cohorts.test.sql (609.6724ms)
+  ✔ DB-37 [FR-4][FR-6] approved members can see other approved members' profiles (0.2976ms)
+  ✔ DB-38 [NFR-Privacy] pending applicants, experts and visitors cannot see member profiles (0.0957ms)
+  ✔ DB-39 [NFR-Privacy] members never see profiles of people who are not approved (0.0863ms)
+  ✔ DB-40 [FR-4] members can edit only their own profile (0.0712ms)
+  ✔ DB-41 [FR-4][NFR-Security] the profile picture bucket is private, max 2 MB, images only (0.0751ms)
+  ✔ DB-42 [FR-4][NFR-Security] members can upload a picture only into their own folder (0.0665ms)
+  ✔ DB-43 [FR-7] admins create cohorts and assign members; members see only their own cohort (0.0629ms)
+  ✔ DB-44 [FR-6][NFR-Privacy] only cohort members can read and post in the cohort chat (0.0675ms)
+  ✔ DB-45 [FR-8] members submit their own monthly check-in, in the right format, and cannot write anyone else's (0.0909ms)
+  ✔ DB-46 [FR-9] coffee chats: members can request other members, never themselves, and only the two people see it (0.0607ms)
+✔ 05_profiles_cohorts.test.sql (667.5183ms)
 ℹ tests 52
 ℹ suites 0
 ℹ pass 52
@@ -119,21 +119,21 @@ CEO XB tests · run mxfk2yht · site http://localhost:3000
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 4214.0072
+ℹ duration_ms 4415.8133
 
 === Security tests ===
-✔ SEC-01 [FR-1][NFR-Security] public sign-up is turned off (invite-only) (5001.3364ms)
-✔ SEC-02 [NFR-Privacy] visitors cannot read any private table (1109.474ms)
-✔ SEC-03 [FR-1][NFR-Security] applications cannot be inserted directly, only through the captcha function (138.6363ms)
-✔ SEC-04 [FR-1][NFR-Security] the live application function rejects bad captchas and missing fields; the honeypot saves nothing (548.6842ms)
-✔ SEC-05 [FR-2][NFR-Security] only admins can approve applications or resend invites (2230.4079ms)
-✔ SEC-06 [FR-3][NFR-Privacy] signed-in accounts that are not approved see nothing (377.779ms)
-✔ SEC-07 [NFR-Security] members cannot give themselves a different role (377.8653ms)
-✔ SEC-08 [FR-5][NFR-Privacy] direct messages are visible only to the two people in the conversation (623.3734ms)
-✔ SEC-09 [FR-5][NFR-Privacy] live message updates reach only the participants (5951.2761ms)
-✔ SEC-10 [FR-4][NFR-Security] profile pictures are private: public links fail, members get expiring signed links (1768.966ms)
-✔ SEC-11 [NFR-Privacy] experts (guest speakers) cannot see members, check-ins or messages (538.1371ms)
-✔ SEC-12 [NFR-Security] the live site sends security headers (no framing, no sniffing, HTTPS only) (369.4004ms)
+✔ SEC-01 [FR-1][NFR-Security] public sign-up is turned off (invite-only) (4836.1488ms)
+✔ SEC-02 [NFR-Privacy] visitors cannot read any private table (989.32ms)
+✔ SEC-03 [FR-1][NFR-Security] applications cannot be inserted directly, only through the captcha function (109.8649ms)
+✔ SEC-04 [FR-1][NFR-Security] the live application function rejects bad captchas and missing fields; the honeypot saves nothing (589.4013ms)
+✔ SEC-05 [FR-2][NFR-Security] only admins can approve applications or resend invites (2350.2864ms)
+✔ SEC-06 [FR-3][NFR-Privacy] signed-in accounts that are not approved see nothing (348.1687ms)
+✔ SEC-07 [NFR-Security] members cannot give themselves a different role (475.6874ms)
+✔ SEC-08 [FR-5][NFR-Privacy] direct messages are visible only to the two people in the conversation (584.6998ms)
+✔ SEC-09 [FR-5][NFR-Privacy] live message updates reach only the participants (5971.402ms)
+✔ SEC-10 [FR-4][NFR-Security] profile pictures are private: public links fail, members get expiring signed links (2686.1423ms)
+✔ SEC-11 [NFR-Privacy] experts (guest speakers) cannot see members, check-ins or messages (759.0657ms)
+✔ SEC-12 [NFR-Security] the live site sends security headers (no framing, no sniffing, HTTPS only) (370.3958ms)
 ℹ tests 12
 ℹ suites 0
 ℹ pass 12
@@ -141,38 +141,38 @@ CEO XB tests · run mxfk2yht · site http://localhost:3000
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 22936.2102
+ℹ duration_ms 24541.6947
 Switching the captcha to Google's test keys for ST-04...
 
 === System tests ===
-✔ ST-01 [FR-1][S1] the home page loads and links to the application (1729.4899ms)
-✔ ST-02 [FR-1][S2][S12] an applicant completes every step and sees their answers before submitting (2224.2322ms)
-✔ ST-03 [FR-1][NFR-Security][S12] submitting without ticking "I'm not a robot" shows an error and saves nothing (1604.3447ms)
-✔ ST-04 [FR-1][S12] a real submission with the captcha reaches the thank-you page and is saved as pending (4742.4109ms)
-✔ ST-05 [FR-2][FR-11][S13] an admin approves the application, which creates the account and emails an invite (7171.0323ms)
-✔ ST-06 [FR-2][FR-3][S14] the invite link opens Set password, and the new member signs in (6755.3784ms)
-✔ ST-07 [FR-2][S13] an admin declines an application: no account is created (5060.7565ms)
-✔ ST-08 [FR-3][NFR-Security][S3][S11] a signed-in account that is not approved is turned away (3173.558ms)
-✔ ST-09 [NFR-Security][S4] visitors who open a member page are sent to sign in (with and without .html) (4128.6528ms)
-✔ ST-10 [FR-3][FR-11][S3][S4] members sign in to the dashboard; the Admin link and page are only for admins (6737.8505ms)
-✔ ST-11 [FR-8][S4] a member saves their monthly update (win, focus, ask) (3679.0455ms)
-✔ ST-12 [FR-4][S5] a member uploads and crops a profile photo and edits their profile (4331.8187ms)
-✔ ST-13 [FR-4][FR-6][NFR-Privacy][S6] the Connect directory lists approved members with complete profiles, never applicants, and search filters it (4676.3422ms)
-✔ ST-14 [FR-9][S7] a member requests a coffee chat and the other member sees it (8607.1779ms)
-✔ ST-15 [FR-13][S8] a member adds a personal event to the calendar (3414.9637ms)
-✔ ST-16 [FR-6][S10] a member posts a discussion that other members can see (6854.8396ms)
-✔ ST-17 [FR-6][FR-7][S15] cohort members see their cohort and chat with it (4932.1838ms)
-✔ ST-18 [FR-5][S16] a member opens a conversation from a link and sends a message (9162.417ms)
-✔ ST-19 [FR-5][FR-10][S16] the other member sees the conversation with an unread badge, then replies (1417.9956ms)
-✔ ST-20 [FR-5][S16] new messages appear live for the other person without reloading (1231.6928ms)
-✔ ST-21 [FR-5][S16] the sender deletes a message and it disappears for both people (1100.9846ms)
-✔ ST-22 [FR-5][S16] clearing a conversation empties it for that person only (1341.0992ms)
-✔ ST-23 [FR-11][S13][S4] an admin posts an announcement and members see it on their dashboard (9381.5448ms)
-✔ ST-24 [FR-14][S13][S9] an admin adds a learning resource and members see it on Learn (6746.6466ms)
-✔ ST-25 [FR-14][NFR-Security][S13] resources with insecure (http) links are refused (5326.9094ms)
-✔ ST-26 [FR-11][S13] an admin changes a member's role in the Members list (5027.8565ms)
-✔ ST-27 [FR-11][NFR-Security][S13] an admin removes a member's access and they can no longer get in (5798.443ms)
-✔ ST-28 [FR-7][S15] an admin creates a cohort and assigns a member to it (5675.2237ms)
+✔ ST-01 [FR-1][S1] the home page loads and links to the application (1951.2776ms)
+✔ ST-02 [FR-1][S2][S12] an applicant completes every step and sees their answers before submitting (2069.2876ms)
+✔ ST-03 [FR-1][NFR-Security][S12] submitting without ticking "I'm not a robot" shows an error and saves nothing (1805.7402ms)
+✔ ST-04 [FR-1][S12] a real submission with the captcha reaches the thank-you page and is saved as pending (4889.7829ms)
+✔ ST-05 [FR-2][FR-11][S13] an admin approves the application, which creates the account and emails an invite (8114.2177ms)
+✔ ST-06 [FR-2][FR-3][S14] the invite link opens Set password, and the new member signs in (5869.3299ms)
+✔ ST-07 [FR-2][S13] an admin declines an application: no account is created (5679.6796ms)
+✔ ST-08 [FR-3][NFR-Security][S3][S11] a signed-in account that is not approved is turned away (3422.5587ms)
+✔ ST-09 [NFR-Security][S4] visitors who open a member page are sent to sign in (with and without .html) (4276.0432ms)
+✔ ST-10 [FR-3][FR-11][S3][S4] members sign in to the dashboard; the Admin link and page are only for admins (6571.225ms)
+✔ ST-11 [FR-8][S4] a member saves their monthly update (win, focus, ask) (3490.6376ms)
+✔ ST-12 [FR-4][S5] a member uploads and crops a profile photo and edits their profile (4463.2054ms)
+✔ ST-13 [FR-4][FR-6][NFR-Privacy][S6] the Connect directory lists approved members with complete profiles, never applicants, and search filters it (4578.3801ms)
+✔ ST-14 [FR-9][S7] a member requests a coffee chat and the other member sees it (8732.0854ms)
+✔ ST-15 [FR-13][S8] a member adds a personal event to the calendar (3551.6512ms)
+✔ ST-16 [FR-6][S10] a member posts a discussion that other members can see (6830.1926ms)
+✔ ST-17 [FR-6][FR-7][S15] cohort members see their cohort and chat with it (4336.4925ms)
+✔ ST-18 [FR-5][S16] a member opens a conversation from a link and sends a message (11086.5653ms)
+✔ ST-19 [FR-5][FR-10][S16] the other member sees the conversation with an unread badge, then replies (1932.791ms)
+✔ ST-20 [FR-5][S16] new messages appear live for the other person without reloading (1784.9063ms)
+✔ ST-21 [FR-5][S16] the sender deletes a message and it disappears for both people (375.9619ms)
+✔ ST-22 [FR-5][S16] clearing a conversation empties it for that person only (1365.0819ms)
+✔ ST-23 [FR-11][S13][S4] an admin posts an announcement and members see it on their dashboard (9276.6258ms)
+✔ ST-24 [FR-14][S13][S9] an admin adds a learning resource and members see it on Learn (7478.1004ms)
+✔ ST-25 [FR-14][NFR-Security][S13] resources with insecure (http) links are refused (5420.8857ms)
+✔ ST-26 [FR-11][S13] an admin changes a member's role in the Members list (5297.3914ms)
+✔ ST-27 [FR-11][NFR-Security][S13] an admin removes a member's access and they can no longer get in (6238.6702ms)
+✔ ST-28 [FR-7][S15] an admin creates a cohort and assigns a member to it (5734.8814ms)
 ℹ tests 28
 ℹ suites 0
 ℹ pass 28
@@ -180,15 +180,15 @@ Switching the captcha to Google's test keys for ST-04...
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 144124.2342
+ℹ duration_ms 149262.263
 Real captcha secret restored and verified.
 
 === Non-functional tests ===
-✔ NF-01 [NFR-Performance] public pages on the live site load in under 3 seconds (4751.957ms)
-✔ NF-02 [NFR-Performance] member pages on the live site load with their data in under 3 seconds (14757.7829ms)
-✔ NF-03 [NFR-Accessibility] text meets WCAG AA colour contrast (4.5:1) on every main page, light and dark mode (45613.2805ms)
-✔ NF-04 [NFR-Mobile] every main page fits a phone screen (no sideways scrolling) (14080.2417ms)
-✔ NF-05 [NFR-Errors][S3] a wrong password shows a clear error message (1946.2731ms)
+✔ NF-01 [NFR-Performance] public pages on the live site load in under 3 seconds (4614.7698ms)
+✔ NF-02 [NFR-Performance] member pages on the live site load with their data in under 3 seconds (13791.932ms)
+✔ NF-03 [NFR-Accessibility] text meets WCAG AA colour contrast (4.5:1) on every main page, light and dark mode (45842.6761ms)
+✔ NF-04 [NFR-Mobile] every main page fits a phone screen (no sideways scrolling) (14072.9313ms)
+✔ NF-05 [NFR-Errors][S3] a wrong password shows a clear error message (1945.7693ms)
 ℹ tests 5
 ℹ suites 0
 ℹ pass 5
@@ -196,9 +196,55 @@ Real captcha secret restored and verified.
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 84149.9079
+ℹ duration_ms 82922.7982
+
+=== AI feature tests ===
+✔ provider diagnostics exclude secrets, messages and unrecognized codes (25.0966ms)
+✔ monthly draft uses only submitted notes and never writes an update (1.2964ms)
+✔ missing authorization is rejected before contacting Gemini (0.422ms)
+✔ invalid session is rejected before contacting Gemini (0.5279ms)
+✔ unapproved account is rejected before contacting Gemini (0.3428ms)
+✔ failed membership check is rejected before contacting Gemini (0.24ms)
+✔ missing consent is rejected before contacting Gemini (0.4344ms)
+✔ unsupported task is rejected before contacting Gemini (0.6055ms)
+✔ invalid JSON is rejected before contacting Gemini (1.1149ms)
+✔ oversized request is rejected before contacting Gemini (1.0253ms)
+✔ blank notes is rejected before contacting Gemini (0.4648ms)
+✔ long field is rejected before contacting Gemini (0.3193ms)
+✔ missing provider key is rejected before contacting Gemini (0.2285ms)
+✔ rate limited is rejected before contacting Gemini (0.2752ms)
+✔ missing migration is rejected before contacting Gemini (0.2397ms)
+✔ invalid chat ID is rejected before contacting Gemini (0.303ms)
+✔ other person's chat is rejected before contacting Gemini (0.6166ms)
+✔ inaccessible chat is rejected before contacting Gemini (1.2399ms)
+✔ unaccepted chat is rejected before contacting Gemini (0.3007ms)
+✔ cancelled chat is rejected before contacting Gemini (0.1833ms)
+✔ coffee agenda excludes names, contact details, and chat messages (1.047ms)
+✔ provider quota produces a safe error (0.8614ms)
+✔ provider failure produces a safe error (1.1513ms)
+✔ provider timeout produces a safe error (0.5466ms)
+✔ malformed draft produces a safe error (0.4066ms)
+✔ overlong output produces a safe error (0.3434ms)
+✔ blocked output produces a safe error (0.4777ms)
+✔ truncated output produces a safe error (0.4679ms)
+✔ CORS preflight and unsupported HTTP methods do not call AI (0.2923ms)
+✔ monthly UI previews a draft without changing or saving notes; cancel preserves them (44.849ms)
+✔ monthly UI applies a draft only after approval, then saves through existing flow (16.8297ms)
+✔ monthly UI handles failure without losing notes or leaving save disabled (15.0629ms)
+✔ monthly UI refuses a stale draft when notes change during generation (15.5629ms)
+✔ coffee UI requires consent before generating and never calls AI when unchecked (4.8484ms)
+✔ coffee UI renders suggestions as text and lets the member dismiss them (2.8988ms)
+✔ coffee UI recovers from quota failures (2.5794ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 249.1156
 
 Cleanup: {"users":0,"applications":0,"announcements":0,"resources":0}
 
-129 passed, 0 failed, 0 skipped
+165 passed, 0 failed, 0 skipped
 Report: C:\Users\martin\Programming\ceoxb\tests\results\REPORT.md

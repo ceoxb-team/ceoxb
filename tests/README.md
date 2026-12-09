@@ -2,7 +2,7 @@
 
 Automated tests for the CEO XB website and its Supabase backend. The latest results are in [results/REPORT.md](results/REPORT.md) and the screenshots in [results/screenshots/](results/screenshots/).
 
-The first full run ([results/REPORT-before-contrast-fix.md](results/REPORT-before-contrast-fix.md)) found WCAG AA contrast defects. Test NF-03 flagged the sign-in labels, the profile photo picker and the dark-mode calendar weekdays. They were fixed in `onboarding_files/onboarding.css` and `design.css`, and all 129 tests now pass.
+The first full run ([results/REPORT-before-contrast-fix.md](results/REPORT-before-contrast-fix.md)) found WCAG AA contrast defects. Test NF-03 flagged the sign-in labels, the profile photo picker and the dark-mode calendar weekdays. They were fixed in `onboarding_files/onboarding.css` and `design.css`, and all tests now pass.
 
 | Suite | Folder | What it tests | How |
 | --- | --- | --- | --- |
@@ -10,9 +10,10 @@ The first full run ([results/REPORT-before-contrast-fix.md](results/REPORT-befor
 | Database | `db/` | Access rules (RLS), triggers, limits and constraints for every main table | SQL files run inside a transaction that is **rolled back**, acting as different users (visitor, pending, member, facilitator, expert, admin). Nothing is saved. |
 | Security | `security/` | Privacy and access through the real public API: sign-up closed, private tables, roles, messages, live updates, profile photos, security headers | supabase-js with temporary accounts |
 | System | `system/` | Full use cases in a real browser: apply, approve, set password, sign in, profile, directory, coffee chats, calendar, discussions, cohorts, messages, admin tools | Playwright with Microsoft Edge or Chrome (headless) |
+| AI features | `ai-assistant.test.mjs` | Rachit's AI assistant: the Edge Function refuses visitors, non-members, missing consent and bad input before contacting Gemini; it never sends names, contact details or chat messages; errors are safe; drafts are only applied after the member approves | Node's test runner with a stand-in for Gemini (no real AI calls, no cost) |
 | Non-functional | `nonfunctional/` | Speed (under 3 seconds on the live site), WCAG AA colour contrast (light and dark mode), phone screens, clear error messages | Playwright + axe-core |
 
-Test IDs (`UT-`, `DB-`, `SEC-`, `ST-`, `NF-`) carry tags for the requirement (`FR-1`…`FR-16`, `NFR-…`) and screen (`S1`…`S16`) they cover. The report uses these tags to build the coverage tables.
+Test IDs (`UT-`, `DB-`, `SEC-`, `ST-`, `NF-`, and `AI-` numbered by the report) carry tags for the requirement (`FR-1`…`FR-16`, `NFR-…`) and screen (`S1`…`S16`) they cover. The report uses these tags to build the coverage tables.
 
 ## Setup (once)
 
@@ -33,7 +34,7 @@ Test IDs (`UT-`, `DB-`, `SEC-`, `ST-`, `NF-`) carry tags for the requirement (`F
 
 ```
 npm test                       # everything (about 10 minutes)
-npm run test:unit              # one suite: unit, db, security, system, nonfunctional
+npm run test:unit              # one suite: unit, db, security, system, nonfunctional, ai
 node run-all.mjs --captcha     # everything, including ST-04 (see below)
 ```
 

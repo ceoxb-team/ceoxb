@@ -20,8 +20,9 @@ const REQUIREMENTS = [
   ["FR-12", "Free trial, subscription, discount codes", "Not built"],
   ["FR-13", "Events", "Partly built (personal events, cohort meetings)"],
   ["FR-14", "Educational content", "Built"],
-  ["FR-15", "AI check-in summary", "Not built (unmerged branch)"],
+  ["FR-15", "AI check-in summary for facilitators", "Not built (the member AI assistant below is a different feature)"],
   ["FR-16", "AI coffee-chat matching", "Not built"],
+  ["AI", "Assistant: monthly-update draft and coffee-chat agenda (added feature)", "Built"],
 ];
 
 const SCREENS = [
@@ -55,7 +56,18 @@ function decode(text) {
     .replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 }
 
-function parseJunit(file) {
+// Rachit's AI tests have plain names, so number and tag them here
+function tagAiTest(name, index) {
+  const tags = ["AI"];
+  if (/monthly/i.test(name)) tags.push("FR-8");
+  if (/coffee|chat/i.test(name)) tags.push("FR-9");
+  if (/rejected|CORS|unsupported/i.test(name)) tags.push("NFR-Security");
+  if (/exclude|consent|secret|only submitted/i.test(name)) tags.push("NFR-Privacy");
+  if (/safe error|failure|recovers|preserves/i.test(name)) tags.push("NFR-Errors");
+  return `AI-${String(index).padStart(2, "0")} ${tags.map((t) => `[${t}]`).join("")} ${name}`;
+}
+
+function parseJunit(file, autoNumber = false) {
   if (!fs.existsSync(file)) return [];
   const xml = fs.readFileSync(file, "utf8");
   const cases = [];
@@ -63,8 +75,9 @@ function parseJunit(file) {
   let match;
   while ((match = pattern.exec(xml))) {
     const attrs = match[1];
-    const name = decode((attrs.match(/name="([^"]*)"/) || [])[1] || "");
-    if (!/^(UT|DB|SEC|ST|NF)-\d+/.test(name)) continue;
+    let name = decode((attrs.match(/name="([^"]*)"/) || [])[1] || "");
+    if (autoNumber) name = tagAiTest(name, cases.length + 1);
+    if (!/^(UT|DB|SEC|ST|NF|AI)-\d+/.test(name)) continue;
     const body = match[3] || "";
     const failure = body.match(/<failure\b[^>]*message="([^"]*)"/);
     const skipped = body.match(/<skipped\b[^>]*message="([^"]*)"/) || (/<skipped/.test(body) ? [null, ""] : null);
@@ -96,7 +109,7 @@ function liveTables() {
 
 export function buildReport({ suites, suiteNames, startedAt, withCaptcha }) {
   const bySuite = {};
-  for (const suite of suites) bySuite[suite] = parseJunit(path.join(TMP_DIR, suite + ".xml"));
+  for (const suite of suites) bySuite[suite] = parseJunit(path.join(TMP_DIR, suite + ".xml"), suite === "ai");
   const all = Object.values(bySuite).flat();
   const count = (list, r) => list.filter((c) => c.result === r).length;
   const summary = { passed: count(all, "PASS"), failed: count(all, "FAIL"), skipped: count(all, "SKIP") };
@@ -163,7 +176,7 @@ export function buildReport({ suites, suiteNames, startedAt, withCaptcha }) {
       tableRow(["File", "Code lines", "Covered", "Coverage"]), tableRow(["---", "---:", "---:", "---:"]));
     for (const r of coverage.rows) out.push(tableRow([r.file, r.lines, r.covered, r.loaded ? r.percent + "%" : "0% (not loaded)"]));
     out.push(tableRow(["**Total**", `**${coverage.total.lines}**`, `**${coverage.total.covered}**`, `**${coverage.total.percent}%**`]), "",
-      "Notes: the three Edge Functions (server code) are covered by unit tests UT-13 to UT-37 instead. " +
+      "Notes: the three Edge Functions (server code) are covered by unit tests UT-13 to UT-37 instead, and the AI assistant (`ai-assistant.js` and its Edge Function) by AI-01 to AI-36, which use a stand-in for Gemini so no real AI calls are made. " +
       "For `set-password.js`, the browser cannot measure the save step because the page changes right after it; ST-06 verifies that step works. " +
       "Lower numbers mostly come from paths the tests don't use, such as the email-code sign-in, LinkedIn import, the guided tour and achievement badges.", "");
   }
