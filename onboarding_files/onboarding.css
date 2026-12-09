@@ -601,7 +601,7 @@ html[data-theme="dark"] .nav-links .home-button:hover {
   max-width: 100%;
   margin: 12px auto 5px;
   text-align: center;
-  color: #eef5ff;
+  color: #1e2022;
 }
 
 .signin-box #signin-form label[for="email"] {
@@ -610,6 +610,12 @@ html[data-theme="dark"] .nav-links .home-button:hover {
   max-width: 100%;
   margin: 0 auto 8px;
   text-align: center;
+  color: #1e2022;
+}
+
+/* Light text only on the dark sign-in card */
+html[data-theme="dark"] .signin-box .invite-label,
+html[data-theme="dark"] .signin-box #signin-form label[for="email"] {
   color: #eef5ff;
 }
 

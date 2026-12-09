@@ -1629,6 +1629,10 @@ html[data-theme="dark"] .completion-bar {
   background: #30475c;
 }
 
+html[data-theme="dark"] .calendar-weekdays {
+  color: #b6c3d1;
+}
+
 html[data-theme="dark"] .calendar-day {
   background: #1e3348;
   color: #eaf2f9;
@@ -1712,6 +1716,12 @@ html[data-theme="dark"] .picture-drop-zone input[type="file"] {
   border: 1px solid #51718d;
   border-radius: 9px;
   padding: 10px;
+}
+
+/* style.css gives the file box a light background (#edit-picture),
+   so keep its "No file chosen" text dark enough to read */
+#edit-picture {
+  color: #34495e;
 }
 
 .picture-drop-zone input[type="file"]::file-selector-button,
