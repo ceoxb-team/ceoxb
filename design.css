@@ -4160,12 +4160,13 @@ html[data-theme="dark"].blue-round-button {
 }
 
 /* Header */
-.cohorts-hero {
-  padding: 42px 46px;
-  margin-bottom: 26px;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  background: linear-gradient(120deg, var(--surface-blue), var(--background));
+.cohorts-hero h1{
+  font-size: 0.1rem;
+  /* padding: 42px 46px; */
+  /* margin-bottom: 26px; */
+  /* border: 1px solid var(--border); */
+  /* border-radius: 18px; */
+  /* background: linear-gradient(120deg, var(--surface-blue), var(--background)); */
 }
 
 .cohorts-eyebrow {
