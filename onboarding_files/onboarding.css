@@ -716,13 +716,6 @@ html[data-theme="dark"] .signin-box #signin-form label[for="email"] {
   margin: 50px auto 0;
 }
 
-.navbar {
-  padding: 20px;
-}
-
-.round-button {
-}
-
 .round-button {
   margin-top: 50px;
   width: 320px;

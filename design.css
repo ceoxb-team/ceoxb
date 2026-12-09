@@ -62,8 +62,13 @@ body {
   box-shadow: 0 2px 12px rgba(8, 44, 80, 0.03);
 }
 
-.logo {
-  flex-shrink: 0;
+.navbar .logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  border-radius: 10px;
+  background: transparent;
+  margin-left: -14px;
 }
 
 .logo img {
@@ -1511,6 +1516,8 @@ body > header {
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
+  min-width: 130px;
+  text-align: center;
 }
 
 .theme-toggle:hover {
@@ -1688,10 +1695,6 @@ html[data-theme="dark"] footer {
 }
 
 html[data-theme="dark"] .navbar .logo {
-  display: inline-flex;
-  align-items: center;
-  padding: 9px 14px;
-  border-radius: 10px;
   background: #ffffff;
 }
 
@@ -2481,9 +2484,6 @@ html[data-theme="dark"] .achievement-celebration-card p {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.5;
-}
-
-  align-self: start;
 }
 
 .coffee-guide-steps {
@@ -3854,6 +3854,7 @@ body {
   font-weight: 600;
   color: #504b4b;
   text-decoration: underline;
+  border: 1px solid transparent;
 }
 
 html[data-theme="dark"] body {
@@ -4012,11 +4013,16 @@ html[data-theme="dark"] .main-btn:hover {
   background: #28618c;
 }
 
-html[data-theme="dark"] .about_info_img {
-  background-color: #eaf3f9;
+.about_info_img {
   padding: 12px;
   border-radius: 14px;
+  background-color: transparent;
 }
+
+html[data-theme="dark"] .about_info_img {
+  background-color: #eaf3f9;
+}
+
 
 .discussion-author {
   font-size: 13px;
