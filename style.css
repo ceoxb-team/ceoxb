@@ -360,6 +360,7 @@ footer {
 .dashboard-card p {
   color: #606873;
   line-height: 1.6;
+  font-size: 0.9rem;
 }
 
 .card-link {
@@ -1032,6 +1033,10 @@ html[data-theme="dark"] .entry-secondary:hover {
 #full-calendar-days .calendar-day.today.selected {
   background: #082c50;
   color: white;
+}
+
+.selected-date-info {
+  font-size: 0.9rem;
 }
 
 .calendar-details h2 {

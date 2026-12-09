@@ -22,8 +22,15 @@
   background: var(--background);
   color: var(--text);
 }
-.ai-assistant summary { cursor: pointer; font-weight: 600; }
-.ai-assistant-content { display: grid; gap: 12px; padding-top: 14px; }
+.ai-assistant summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ai-assistant-content {
+  display: grid;
+  gap: 12px;
+  padding-top: 14px;
+}
 .ai-assistant textarea {
   width: 100%;
   box-sizing: border-box;
@@ -35,16 +42,53 @@
   font: inherit;
   resize: vertical;
 }
-.ai-consent { display: flex; align-items: flex-start; gap: 10px; margin: 12px 0; font-weight: normal; }
-.ai-consent input[type="checkbox"] { width: auto; flex: 0 0 auto; margin-top: 6px; }
-.ai-notice { font-size: 0.875rem; color: var(--muted); }
-.ai-draft { margin-top: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; overflow-wrap: anywhere; }
-.ai-draft p, .ai-draft li { white-space: pre-wrap; }
-.ai-draft ul, .ai-draft ol { padding-left: 24px; }
-.ai-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-.ai-assistant button:disabled { opacity: 0.6; cursor: wait; }
-.ai-assistant [hidden] { display: none; }
-.ai-assistant :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.ai-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 0;
+  font-weight: normal;
+}
+.ai-consent input[type="checkbox"] {
+  width: auto;
+  flex: 0 0 auto;
+  margin-top: 6px;
+}
+.ai-notice {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.ai-draft {
+  margin-top: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.ai-draft p,
+.ai-draft li {
+  white-space: pre-wrap;
+}
+.ai-draft ul,
+.ai-draft ol {
+  padding-left: 24px;
+}
+.ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ai-assistant button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.ai-assistant [hidden] {
+  display: none;
+}
+.ai-assistant :focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
@@ -172,6 +216,7 @@ body {
 .dashboard-card,
 .stat-card {
   padding: 26px;
+  padding-bottom: 0.5px;
 }
 
 .dashboard-card > h2:first-child {
@@ -197,8 +242,10 @@ body {
 .card-link,
 .signin-button,
 .application-next {
-  display: inline-flex;
+  display: flex;
   align-items: center;
+  width: 70%;
+  margin: 0 auto;
   justify-content: center;
   min-height: 46px;
   padding: 12px 20px;
@@ -212,6 +259,7 @@ body {
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.2s ease;
+  font-weight: 600;
 }
 
 .card-link:hover,
@@ -406,7 +454,7 @@ summary:focus-visible {
 .calendar-help-text,
 .calendar-form-help {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 0.9rem;
   line-height: 1.6;
 }
 
@@ -1061,7 +1109,8 @@ body > header {
 
 .reward-badge img {
   width: 100%;
-  height: 100%;}
+  height: 100%;
+}
 
 .reward-icon {
   display: flex;
@@ -1148,7 +1197,6 @@ body > header {
     transition: none;
   }
 }
-
 
 .discussion-feed .section-heading {
   margin-bottom: 22px;
@@ -2988,7 +3036,7 @@ html[data-theme="dark"] .coffee-danger-button {
 }
 
 .calendar-event-form label {
-  font-size: 13px;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--text);
 }
@@ -3005,7 +3053,8 @@ html[data-theme="dark"] .coffee-danger-button {
 }
 
 .calendar-event-form button {
-  margin-top: 8px;
+  margin-top: 7px;
+  margin-bottom: -15px;
 }
 
 .calendar-event-list {
@@ -3064,13 +3113,14 @@ html[data-theme="dark"] .coffee-danger-button {
 }
 
 .calendar-coffee-link {
-  display: block;
-  width: 100%;
-  margin-top: 12px;
-  padding: 14px;
+  display: flex;
+  width: 70%;
+  /* margin-: 12px; */
+  margin: 0 auto;
+  /* padding: 14px; */
   text-align: center;
-  text-decoration: none;
-  font: inherit;
+  /* text-decoration: none; */
+  /* font: inherit; */
   font-weight: 600;
 }
 
@@ -3899,7 +3949,6 @@ html[data-theme="dark"] .signin-apply-button:hover {
   background: #315170;
 }
 
-
 html[data-theme="dark"],
 html[data-theme="dark"] body {
   background: #101b2a;
@@ -3915,7 +3964,6 @@ html[data-theme="dark"] .auth-page {
   color: #edf4fa;
 }
 
-
 html[data-theme="dark"] .dashboard-header h1,
 html[data-theme="dark"] .dashboard-header h2,
 html[data-theme="dark"] .section-heading h2,
@@ -3929,7 +3977,6 @@ html[data-theme="dark"] .hero p {
   color: #b0c0ce;
 }
 
-
 html[data-theme="dark"] .dashboard-card,
 html[data-theme="dark"] .calendar-dashboard-card,
 html[data-theme="dark"] .connect-search,
@@ -3939,7 +3986,6 @@ html[data-theme="dark"] .learn-topic-card {
   color: #edf4fa;
   border-color: #33495e;
 }
-
 
 html[data-theme="dark"] .dashboard-card h2,
 html[data-theme="dark"] .dashboard-card h3,
@@ -4023,7 +4069,6 @@ html[data-theme="dark"] .about_info_img {
   background-color: #eaf3f9;
 }
 
-
 .discussion-author {
   font-size: 13px;
   color: var(--muted);
@@ -4048,7 +4093,6 @@ html[data-theme="dark"].blue-round-button {
   color: white;
 }
 
-
 /* CEO XB Cohorts Page */
 
 .cohorts-page {
@@ -4062,11 +4106,7 @@ html[data-theme="dark"].blue-round-button {
   margin-bottom: 26px;
   border: 1px solid var(--border);
   border-radius: 18px;
-  background: linear-gradient(
-    120deg,
-    var(--surface-blue),
-    var(--background)
-  );
+  background: linear-gradient(120deg, var(--surface-blue), var(--background));
 }
 
 .cohorts-eyebrow {
@@ -4574,7 +4614,6 @@ html[data-theme="dark"] .cohort-meeting-label.required {
   }
 }
 
-
 .cohort-panel label {
   display: block;
   margin: 15px 0 6px;
@@ -4617,14 +4656,14 @@ html[data-theme="dark"] .cohort-meeting-label.required {
 }
 
 .section-subnav {
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
 }
 
 html[data-theme="dark"] .section-subnav a:hover,
 html[data-theme="dark"] .section-subnav a[aria-current="page"] {
-    background: #263e58;
-    color: #eef5ff;
+  background: #263e58;
+  color: #eef5ff;
 }
 
 .account-menu {
