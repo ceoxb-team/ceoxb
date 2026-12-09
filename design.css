@@ -239,6 +239,29 @@ body {
   color: var(--muted);
 }
 
+.save-event-button {
+  display: flex;
+  align-items: center;
+  width: 0%;
+  /* padding: px; */
+  margin: 0 auto;
+  justify-content: center;
+  padding: 2px 20px;
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+  background: #28618c;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-weight: 600;
+}
+
 .signin-button {
   display: flex;
   align-items: center;
@@ -260,6 +283,10 @@ body {
   cursor: pointer;
   transition: background-color 0.2s ease;
   font-weight: 600;
+}
+
+#red-asterisk {
+  color: red;
 }
 
 .card-link,
@@ -321,8 +348,6 @@ summary:focus-visible {
   margin-bottom: 32px;
   padding: 26px 30px;
 }
-
-
 
 .dashboard-quick-access h2 {
   margin: 0 0 6px;
@@ -1521,10 +1546,20 @@ body > header {
   color: white;
   border: none;
   border-radius: 9px;
-  padding: 12px 20px;
+  padding: 6px 17px;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
+  margin-top: 1rem;
+  margin-bottom: -2rem;
+}
+
+.cohort-save-btn {
+  display: block;
+  margin-left: auto;
+  margin-top: -0.2rem;
+  /* margin-bottom: 2px; */
+  margin-bottom: -1.2rem;
 }
 
 .cohort-save-btn:hover,
