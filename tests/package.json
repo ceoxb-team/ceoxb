@@ -1,0 +1,20 @@
+{
+  "name": "ceoxb-tests",
+  "private": true,
+  "description": "Automated tests for CEO XB (unit, database, security, system, non-functional).",
+  "type": "module",
+  "scripts": {
+    "test": "node run-all.mjs",
+    "test:unit": "node run-all.mjs unit",
+    "test:db": "node run-all.mjs db",
+    "test:security": "node run-all.mjs security",
+    "test:system": "node run-all.mjs system",
+    "test:nonfunctional": "node run-all.mjs nonfunctional"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "2.45.4",
+    "axe-core": "4.10.2",
+    "playwright-core": "1.49.1",
+    "serve": "14.2.4"
+  }
+}
