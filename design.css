@@ -239,8 +239,30 @@ body {
   color: var(--muted);
 }
 
+.signin-button {
+  display: flex;
+  align-items: center;
+  width: 30%;
+  /* padding: px; */
+  margin: 0 auto;
+  justify-content: center;
+  padding: 2px 20px;
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+  background: #28618c;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-weight: 600;
+}
+
 .card-link,
-.signin-button,
 .application-next {
   display: flex;
   align-items: center;
@@ -299,6 +321,8 @@ summary:focus-visible {
   margin-bottom: 32px;
   padding: 26px 30px;
 }
+
+
 
 .dashboard-quick-access h2 {
   margin: 0 0 6px;
