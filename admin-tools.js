@@ -140,9 +140,11 @@
       ? formatDate(member.last_sign_in_at)
       : "Hasn't finished setting up";
 
-    // Actions
-    const actions = document.createElement("td");
+    // Actions (buttons sit in a wrapper so the cell stays a normal table cell)
+    const actionsCell = document.createElement("td");
+    const actions = document.createElement("div");
     actions.className = "admin-member-actions";
+    actionsCell.appendChild(actions);
 
     if (!isMe) {
       if (!member.set_up) {
@@ -156,7 +158,7 @@
       }));
     }
 
-    row.append(who, roleCell, seen, actions);
+    row.append(who, roleCell, seen, actionsCell);
     list.appendChild(row);
   }
 

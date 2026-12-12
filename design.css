@@ -5360,7 +5360,12 @@ html[data-theme="dark"] .admin-badge-declined {
 .admin-member-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
+}
+
+.admin-member-actions button {
+  white-space: nowrap;
 }
 
 .admin-member-actions button,
